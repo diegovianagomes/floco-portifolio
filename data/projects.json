@@ -1,0 +1,5393 @@
+[
+ {
+  "slug": "into-the-woods",
+  "categoria": "residencial",
+  "titulo": "Into the woods",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/into-the-woods/01",
+   "w": 1600,
+   "h": 893
+  },
+  "fotos": [
+   {
+    "src": "/projetos/into-the-woods/02",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/projetos/into-the-woods/03",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/projetos/into-the-woods/04",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/into-the-woods/05",
+    "w": 1600,
+    "h": 1132
+   }
+  ]
+ },
+ {
+  "slug": "casa-sigma",
+  "categoria": "residencial",
+  "titulo": "Casa Sigma",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/casa-sigma/01",
+   "w": 1600,
+   "h": 1195
+  },
+  "fotos": [
+   {
+    "src": "/projetos/casa-sigma/02",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/casa-sigma/03",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/casa-sigma/04",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/casa-sigma/05",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/casa-sigma/06",
+    "w": 1600,
+    "h": 1599
+   }
+  ]
+ },
+ {
+  "slug": "jundiai-cabin",
+  "categoria": "residencial",
+  "titulo": "Jundiaí Cabin",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/jundiai-cabin/01",
+   "w": 1600,
+   "h": 900
+  },
+  "fotos": [
+   {
+    "src": "/projetos/jundiai-cabin/02",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/jundiai-cabin/03",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/jundiai-cabin/04",
+    "w": 1600,
+    "h": 894
+   }
+  ]
+ },
+ {
+  "slug": "share",
+  "categoria": "incorporacao",
+  "titulo": "Share",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/share/01",
+   "w": 1152,
+   "h": 1673
+  },
+  "fotos": [
+   {
+    "src": "/projetos/share/02",
+    "w": 928,
+    "h": 1312
+   },
+   {
+    "src": "/projetos/share/03",
+    "w": 1600,
+    "h": 2179
+   },
+   {
+    "src": "/projetos/share/04",
+    "w": 1080,
+    "h": 1920
+   },
+   {
+    "src": "/projetos/share/05",
+    "w": 1080,
+    "h": 1920
+   }
+  ]
+ },
+ {
+  "slug": "guyana-lodges-02",
+  "categoria": "residencial",
+  "titulo": "Guyana Lodges 02",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/guyana-lodges-02/01",
+   "w": 1080,
+   "h": 1920
+  },
+  "fotos": [
+   {
+    "src": "/projetos/guyana-lodges-02/02",
+    "w": 1080,
+    "h": 1920
+   },
+   {
+    "src": "/projetos/guyana-lodges-02/03",
+    "w": 1080,
+    "h": 1920
+   },
+   {
+    "src": "/projetos/guyana-lodges-02/04",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ {
+  "slug": "bahia-house",
+  "categoria": "residencial",
+  "titulo": "Bahia House",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/bahia-house/01",
+   "w": 1600,
+   "h": 1195
+  },
+  "fotos": [
+   {
+    "src": "/projetos/bahia-house/02",
+    "w": 1600,
+    "h": 1195
+   },
+   {
+    "src": "/projetos/bahia-house/03",
+    "w": 1600,
+    "h": 893
+   }
+  ]
+ },
+ {
+  "slug": "vidal",
+  "categoria": "incorporacao",
+  "titulo": "VIDAL",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/vidal/01",
+   "w": 1600,
+   "h": 2844
+  },
+  "fotos": [
+   {
+    "src": "/projetos/vidal/02",
+    "w": 1600,
+    "h": 2844
+   },
+   {
+    "src": "/projetos/vidal/03",
+    "w": 1600,
+    "h": 2716
+   }
+  ]
+ },
+ {
+  "slug": "guyana-lodges-01",
+  "categoria": "residencial",
+  "titulo": "Guyana Lodges 01",
+  "ano": "2023",
+  "local": "Guyana",
+  "area": "90 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Hotelaria",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana",
+  "fotografia": "Pixl Media",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "A visão arquitetônica deste projeto é a de um refúgio, um santuário para aqueles que buscam pausa e contemplação em meio ao ritmo acelerado da vida contemporânea. Mais do que um espaço construído, trata-se de uma experiência onde luxo e serenidade se entrelaçam, dissolvendo as fronteiras entre o abrigo e a paisagem. Situado no coração da vibrante floresta tropical da Guiana, o projeto adota uma estrutura modular e ortogonal, evocando a simplicidade geométrica como estratégia de ordenação do espaço. Cada módulo opera como um microcosmo de bem-estar, um oásis que, além de promover o descanso e a imersão na natureza, acomoda as demandas pragmáticas da vida moderna, um espaço onde o envio de um e-mail ou uma breve chamada telefônica coexistem com o som das folhas. O terreno escolhido se insere na densidade exuberante de uma floresta tropical, onde a paisagem se manifesta não como um fundo passivo, mas como um ator fundamental da composição arquitetônica. Longe de uma imposição sobre o solo, a edificação emerge do contexto, buscando uma relação de coexistência e respeito. A implantação será definida por uma leitura atenta da topografia, garantindo tanto a privacidade quanto a maximização das vistas e da iluminação natural. O uso de materiais locais e estratégias construtivas sustentáveis não apenas minimizam o impacto ambiental, mas também ressignificam a noção de habitar em um ambiente onde a presença humana deve ser percebida como efêmera, integrada e, sobretudo, consciente."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/guyana-lodges-01/01",
+   "w": 1600,
+   "h": 1461
+  },
+  "fotos": [
+   {
+    "src": "/projetos/guyana-lodges-01/02",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/guyana-lodges-01/03",
+    "w": 1400,
+    "h": 1674
+   },
+   {
+    "src": "/projetos/guyana-lodges-01/04",
+    "w": 1400,
+    "h": 1160
+   },
+   {
+    "src": "/projetos/guyana-lodges-01/05",
+    "w": 1600,
+    "h": 1357
+   },
+   {
+    "src": "/projetos/guyana-lodges-01/06",
+    "w": 1600,
+    "h": 1658
+   },
+   {
+    "src": "/projetos/guyana-lodges-01/07",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ {
+  "slug": "vila",
+  "categoria": "incorporacao",
+  "titulo": "Vila São João",
+  "ano": "2023",
+  "local": "Varginha, MG",
+  "area": "4.280 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/vila/01",
+   "w": 1600,
+   "h": 1218
+  },
+  "fotos": [
+   {
+    "src": "/projetos/vila/02",
+    "w": 1600,
+    "h": 1268
+   },
+   {
+    "src": "/projetos/vila/03",
+    "w": 1600,
+    "h": 1350
+   },
+   {
+    "src": "/projetos/vila/04",
+    "w": 1600,
+    "h": 1132
+   },
+   {
+    "src": "/projetos/vila/05",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/vila/06",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/vila/07",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/vila/08",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ {
+  "slug": "nino",
+  "categoria": "incorporacao",
+  "titulo": "NINO",
+  "ano": "2023",
+  "local": "Varginha, MG",
+  "area": "2.350 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/nino/01",
+   "w": 1600,
+   "h": 2005
+  },
+  "fotos": [
+   {
+    "src": "/projetos/nino/02",
+    "w": 1600,
+    "h": 1999
+   },
+   {
+    "src": "/projetos/nino/03",
+    "w": 1600,
+    "h": 1985
+   }
+  ]
+ },
+ {
+  "slug": "curuzu",
+  "categoria": "urbanismo",
+  "titulo": "Curuzu",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/curuzu/01",
+   "w": 1600,
+   "h": 900
+  },
+  "fotos": [
+   {
+    "src": "/projetos/curuzu/02",
+    "w": 1600,
+    "h": 875
+   },
+   {
+    "src": "/projetos/curuzu/03",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/curuzu/04",
+    "w": 1600,
+    "h": 1641
+   },
+   {
+    "src": "/projetos/curuzu/05",
+    "w": 1600,
+    "h": 1087
+   },
+   {
+    "src": "/projetos/curuzu/06",
+    "w": 1600,
+    "h": 662
+   },
+   {
+    "src": "/projetos/curuzu/07",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/curuzu/08",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/curuzu/09",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/projetos/curuzu/10",
+    "w": 1600,
+    "h": 1719
+   },
+   {
+    "src": "/projetos/curuzu/11",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/projetos/curuzu/12",
+    "w": 1600,
+    "h": 1485
+   },
+   {
+    "src": "/projetos/curuzu/13",
+    "w": 1600,
+    "h": 2265
+   },
+   {
+    "src": "/projetos/curuzu/14",
+    "w": 1600,
+    "h": 2334
+   }
+  ]
+ },
+ {
+  "slug": "casa-alem-mar",
+  "categoria": "residencial",
+  "titulo": "Casa Além Mar",
+  "ano": "2023",
+  "local": "Louzada (Portugal)",
+  "area": "1.050 m²",
+  "status": "Em desenvolvimento",
+  "programa": "",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana",
+  "fotografia": "Pixl Media",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "Uma casa portuguesa que se desdobra em uma multiplicidade de significados que transcende a mera soma de seus espaços, oito quartos, sendo dois no porão, salas de estar e jantar, cozinha, lavanderia, despensa, um banheiro compartilhado, garagem para dois carros e uma piscina futura, que se articulam num jogo de presença e ausência. O terreno, já constituído por um muro de pedra que não apenas delimita, mas também evoca uma divisão dialética, revela duas áreas: uma a oeste, com elevações mais planas e uma plantação de vinhedos que inscreve a estabilidade, e outra a leste, onde o declive, cada vez mais íngreme em direção à via pública, interroga a própria noção de limite. A proximidade, três metros do muro, não é apenas medida, mas um ponto de interseção entre o pré-existente e o projetado, onde a entrada central articula, de forma desconstruída, as áreas de estar, dormitórios e serviços, garantindo autonomia e inter-relação. O concreto aparente, escolhido por sua ressonância com a materialidade da terra, revela simultaneamente o robusto e o efêmero, num contínuo de presença e ressignificação dos espaços."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/casa-alem-mar/01",
+   "w": 1600,
+   "h": 1152
+  },
+  "fotos": [
+   {
+    "src": "/projetos/casa-alem-mar/02",
+    "w": 1600,
+    "h": 1273
+   },
+   {
+    "src": "/projetos/casa-alem-mar/03",
+    "w": 1600,
+    "h": 1091
+   },
+   {
+    "src": "/projetos/casa-alem-mar/04",
+    "w": 1600,
+    "h": 1293
+   },
+   {
+    "src": "/projetos/casa-alem-mar/05",
+    "w": 1600,
+    "h": 923
+   },
+   {
+    "src": "/projetos/casa-alem-mar/06",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/casa-alem-mar/07",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/casa-alem-mar/08",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/casa-alem-mar/09",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/casa-alem-mar/10",
+    "w": 1600,
+    "h": 1220
+   },
+   {
+    "src": "/projetos/casa-alem-mar/11",
+    "w": 1600,
+    "h": 1215
+   },
+   {
+    "src": "/projetos/casa-alem-mar/12",
+    "w": 1600,
+    "h": 1220
+   }
+  ]
+ },
+ {
+  "slug": "lisp",
+  "categoria": "institucional",
+  "titulo": "LISP",
+  "ano": "2022",
+  "local": "São Paulo, SP",
+  "area": "4.280 m²",
+  "status": "Concurso",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes, Fran Selvatti, Maria Inocencio",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "Um lugar disponível a acontecimentos coletivos ou individuais. O Complexo cultural. Social e Esportivo da Liga solidaria, localizado no conjunto arquitetônico do educandário Do Duarte é em sua essência, um novo parque urbano na Raposo Tavares, tanto na relação de inserção da nova arquitetura com o verde existente, quanto pelo caráter público proveniente da sua fluidez espacial das arquiteturas que compõe o complexo"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Partido"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto parte de uma relação entre massa verde preexistente e espaços que precisavam ser resignados. Dividimos o programa em dois setores no imenso terreno, com a revitalização do estádio, adaptando o campo de futebol as medidas oficiais e inserindo o novo programa esportivo com o Ginásio Poliesportivo com capacidade para 600 pessoas e 8 vestiários disponíveis para eventos simultâneos sendo que 2 planejados para atletas Paralímpicos nos campos 2 e a Piscina Semiolímpica coberta localizada no atual Campo 3. subindo o eixo histórico definimos o Centro Sociocultural e no local da antiga quadra poliesportiva locamos a piscina de lazer. Propomos também a conexão dos dois planos Sociocultural e Esportivo por meio de trilha onde propomos instalação de ambientes lúdicos como o espaço zen"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Tectônica"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Tectonicamente a edificação fundamenta-se na dialética entre peso e leveza. Composto em quase sua totalidade de estrutura de Madeira engenheira, com Pilares e Vigas de MLC e utilização do compósito CLT-Concreto na lajes que possuem uma capacidade de resistência aproximadamente 3-5 vezes maior do que as estruturas convencionais de madeira ou concreto. Seguindo um grid estrutural com base na modulação 1.25m que refletem nas lamelas de clt criam um grid de cheios e vazios que envelopam a edificação que pousam sobre dois blocos de concreto armado onde localizamos a cafeteria e o auditório que se abre para o estádio de futebol e a sinuoso complexo esportivo que partem da inserção de dois blocos rígidos no meio da mata mas pedem licença para pode conviver com a vegetação, assim nasce as curvas do Ginásio Poliesportivo e Piscina coberta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Com amplas areas de estar e connvivio, encontro eocio temos espaços planejados que sobrepoes com vazios fechados e abertos corredores, varandas, escadas e ammbientes, que se articulam com salas de uso multiplo, bibliotecas , coworking, auditorio/Cinema, quadra e Piscina. Que resultam em um grandioso complexo. Com esse projeto da liga solidaria, o contexto humano existente ganhara seu lugar de convergencia."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/lisp/01",
+   "w": 1600,
+   "h": 1986
+  },
+  "fotos": [
+   {
+    "src": "/projetos/lisp/02",
+    "w": 1536,
+    "h": 2752
+   },
+   {
+    "src": "/projetos/lisp/03",
+    "w": 1400,
+    "h": 659
+   },
+   {
+    "src": "/projetos/lisp/04",
+    "w": 1400,
+    "h": 755
+   },
+   {
+    "src": "/projetos/lisp/05",
+    "w": 1600,
+    "h": 620
+   },
+   {
+    "src": "/projetos/lisp/06",
+    "w": 1600,
+    "h": 1276
+   },
+   {
+    "src": "/projetos/lisp/07",
+    "w": 1600,
+    "h": 1289
+   }
+  ]
+ },
+ {
+  "slug": "prlv",
+  "categoria": "incorporacao",
+  "titulo": "PRLV",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/prlv/01",
+   "w": 1600,
+   "h": 3023
+  },
+  "fotos": [
+   {
+    "src": "/projetos/prlv/02",
+    "w": 1600,
+    "h": 2844
+   },
+   {
+    "src": "/projetos/prlv/03",
+    "w": 1600,
+    "h": 2684
+   }
+  ]
+ },
+ {
+  "slug": "ipe",
+  "categoria": "residencial",
+  "titulo": "IPE",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/ipe/01",
+   "w": 1600,
+   "h": 1600
+  },
+  "fotos": [
+   {
+    "src": "/projetos/ipe/02",
+    "w": 1600,
+    "h": 1853
+   },
+   {
+    "src": "/projetos/ipe/03",
+    "w": 1600,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "slug": "ttpa",
+  "categoria": "incorporacao",
+  "titulo": "TTPA",
+  "ano": "2022",
+  "local": "Pouso Alegre, MG",
+  "area": "3.500 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes, Fran Selvatti",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/ttpa/01",
+   "w": 1136,
+   "h": 2048
+  },
+  "fotos": [
+   {
+    "src": "/projetos/ttpa/02",
+    "w": 1136,
+    "h": 2048
+   },
+   {
+    "src": "/projetos/ttpa/03",
+    "w": 1136,
+    "h": 2048
+   }
+  ]
+ },
+ {
+  "slug": "vafm",
+  "categoria": "incorporacao",
+  "titulo": "VAFM",
+  "ano": "2022",
+  "local": "Francavilla al Mare, Itália",
+  "area": "768 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes, Fran Selvatti",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/vafm/01",
+   "w": 1600,
+   "h": 2194
+  },
+  "fotos": [
+   {
+    "src": "/projetos/vafm/02",
+    "w": 1600,
+    "h": 2194
+   },
+   {
+    "src": "/projetos/vafm/03",
+    "w": 1600,
+    "h": 2194
+   },
+   {
+    "src": "/projetos/vafm/04",
+    "w": 1600,
+    "h": 2194
+   },
+   {
+    "src": "/projetos/vafm/05",
+    "w": 1600,
+    "h": 2194
+   }
+  ]
+ },
+ {
+  "slug": "fblvs",
+  "categoria": "incorporacao",
+  "titulo": "FBLVS",
+  "ano": "2022",
+  "local": "Lavras, MG",
+  "area": "860 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes, Fran Selvatti",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/fblvs/01",
+   "w": 1184,
+   "h": 2048
+  },
+  "fotos": [
+   {
+    "src": "/projetos/fblvs/02",
+    "w": 1184,
+    "h": 2048
+   },
+   {
+    "src": "/projetos/fblvs/03",
+    "w": 1600,
+    "h": 1264
+   },
+   {
+    "src": "/projetos/fblvs/04",
+    "w": 1600,
+    "h": 2759
+   }
+  ]
+ },
+ {
+  "slug": "jfkit",
+  "categoria": "incorporacao",
+  "titulo": "JFKIT",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/jfkit/01",
+   "w": 1536,
+   "h": 2752
+  },
+  "fotos": [
+   {
+    "src": "/projetos/jfkit/02",
+    "w": 1536,
+    "h": 2752
+   },
+   {
+    "src": "/projetos/jfkit/03",
+    "w": 1600,
+    "h": 1980
+   },
+   {
+    "src": "/projetos/jfkit/04",
+    "w": 1536,
+    "h": 2752
+   },
+   {
+    "src": "/projetos/jfkit/05",
+    "w": 1536,
+    "h": 2752
+   },
+   {
+    "src": "/projetos/jfkit/06",
+    "w": 1536,
+    "h": 2752
+   },
+   {
+    "src": "/projetos/jfkit/07",
+    "w": 1536,
+    "h": 2752
+   }
+  ]
+ },
+ {
+  "slug": "232mic",
+  "categoria": "incorporacao",
+  "titulo": "232MIC",
+  "ano": "2022",
+  "local": "Traverse City, MI",
+  "area": "3.428,88 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes, Fran Selvatti",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/232mic/01",
+   "w": 1600,
+   "h": 1685
+  },
+  "fotos": [
+   {
+    "src": "/projetos/232mic/02",
+    "w": 1600,
+    "h": 1875
+   },
+   {
+    "src": "/projetos/232mic/03",
+    "w": 1600,
+    "h": 847
+   },
+   {
+    "src": "/projetos/232mic/04",
+    "w": 1600,
+    "h": 1232
+   },
+   {
+    "src": "/projetos/232mic/05",
+    "w": 1600,
+    "h": 2081
+   },
+   {
+    "src": "/projetos/232mic/06",
+    "w": 1600,
+    "h": 1152
+   },
+   {
+    "src": "/projetos/232mic/07",
+    "w": 800,
+    "h": 450
+   },
+   {
+    "src": "/projetos/232mic/08",
+    "w": 800,
+    "h": 450
+   },
+   {
+    "src": "/projetos/232mic/09",
+    "w": 800,
+    "h": 450
+   },
+   {
+    "src": "/projetos/232mic/10",
+    "w": 800,
+    "h": 450
+   },
+   {
+    "src": "/projetos/232mic/11",
+    "w": 1600,
+    "h": 1938
+   }
+  ]
+ },
+ {
+  "slug": "bubhz",
+  "categoria": "incorporacao",
+  "titulo": "BUBHZ",
+  "ano": "2022",
+  "local": "Belo Horizonte, MG",
+  "area": "3.428,88 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes, Fran Selvatti",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "Estudo em desenvolvimento em Belo Horizonte, no bairro Buritis. Edificio concebido com componentes modulares de madeira engenheirada, que teve todo o seu design baseado em conceitos que minimizam o impacto ambiental, utilizando materiais que apresentam ao meio ambiente índices zero em emissões poluentes. Possui 5 pavimentos, sendo 12 unidades de 90m² e 4 unidades de 180m² alem de um terreo com 1 espaço comercial e abertura para a rua promovendo a segurança pois enquanto pedestres, criamos “olhos na rua”"
+   }
+  ],
+  "capa": {
+   "src": "/projetos/bubhz/01",
+   "w": 1600,
+   "h": 900
+  },
+  "fotos": [
+   {
+    "src": "/projetos/bubhz/02",
+    "w": 1600,
+    "h": 1721
+   },
+   {
+    "src": "/projetos/bubhz/03",
+    "w": 1600,
+    "h": 626
+   },
+   {
+    "src": "/projetos/bubhz/04",
+    "w": 1352,
+    "h": 2048
+   }
+  ]
+ },
+ {
+  "slug": "tiny-house",
+  "categoria": "residencial",
+  "titulo": "Tiny House",
+  "ano": "2022",
+  "local": "Campinas, SP",
+  "area": "21,6 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana, Fran Selvatti",
+  "fotografia": "Pixl Media",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/tiny-house/01",
+   "w": 1600,
+   "h": 1600
+  },
+  "fotos": [
+   {
+    "src": "/projetos/tiny-house/02",
+    "w": 1600,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "slug": "mimo",
+  "categoria": "residencial",
+  "titulo": "Chalé Mimo",
+  "ano": "2021",
+  "local": "Jundiaí, SP",
+  "area": "35 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana, Fran Selvatti",
+  "fotografia": "Pixl Media",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/mimo/01",
+   "w": 1600,
+   "h": 1705
+  },
+  "fotos": [
+   {
+    "src": "/projetos/mimo/02",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/projetos/mimo/03",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/projetos/mimo/04",
+    "w": 1600,
+    "h": 1200
+   }
+  ]
+ },
+ {
+  "slug": "residencial-pituba",
+  "categoria": "incorporacao",
+  "titulo": "Residencial Pituba",
+  "ano": "",
+  "local": "",
+  "area": "",
+  "status": "",
+  "programa": "",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/residencial-pituba/01",
+   "w": 1600,
+   "h": 1428
+  },
+  "fotos": [
+   {
+    "src": "/projetos/residencial-pituba/02",
+    "w": 1600,
+    "h": 2007
+   }
+  ]
+ },
+ {
+  "slug": "casa-da-fazenda",
+  "categoria": "residencial",
+  "titulo": "Casa da Fazenda",
+  "ano": "2021",
+  "local": "Boituva, SP",
+  "area": "196 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/casa-da-fazenda/01",
+   "w": 1600,
+   "h": 893
+  },
+  "fotos": [
+   {
+    "src": "/projetos/casa-da-fazenda/02",
+    "w": 1600,
+    "h": 1195
+   },
+   {
+    "src": "/projetos/casa-da-fazenda/03",
+    "w": 1600,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "slug": "casa-grid",
+  "categoria": "residencial",
+  "titulo": "Casa Grid",
+  "ano": "2021",
+  "local": "Boituva, SP",
+  "area": "250 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/casa-grid/01",
+   "w": 1600,
+   "h": 893
+  },
+  "fotos": [
+   {
+    "src": "/projetos/casa-grid/02",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/projetos/casa-grid/03",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/projetos/casa-grid/04",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/casa-grid/05",
+    "w": 1600,
+    "h": 1396
+   }
+  ]
+ },
+ {
+  "slug": "tiny",
+  "categoria": "residencial",
+  "titulo": "Tiny",
+  "ano": "2021",
+  "local": "Jundiaí, SP",
+  "area": "24 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/tiny/01",
+   "w": 1600,
+   "h": 893
+  },
+  "fotos": [
+   {
+    "src": "/projetos/tiny/02",
+    "w": 1475,
+    "h": 851
+   },
+   {
+    "src": "/projetos/tiny/03",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/projetos/tiny/04",
+    "w": 1600,
+    "h": 893
+   }
+  ]
+ },
+ {
+  "slug": "studios-bauth",
+  "categoria": "incorporacao",
+  "titulo": "Studios Bauth",
+  "ano": "2021",
+  "local": "Lavras, MG",
+  "area": "1.200 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/studios-bauth/01",
+   "w": 1600,
+   "h": 1600
+  },
+  "fotos": [
+   {
+    "src": "/projetos/studios-bauth/02",
+    "w": 1600,
+    "h": 1774
+   },
+   {
+    "src": "/projetos/studios-bauth/03",
+    "w": 1600,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "slug": "coliving-lavras",
+  "categoria": "incorporacao",
+  "titulo": "Coliving Lavras",
+  "ano": "2021",
+  "local": "Lavras, MG",
+  "area": "5.936 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "Indicado ao Golden Trezzini Awards 2021",
+  "equipe": "Paula Louzada, Diego Viana, Lua Andrade, Fran Selvatti",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/coliving-lavras/01",
+   "w": 1268,
+   "h": 1920
+  },
+  "fotos": [
+   {
+    "src": "/projetos/coliving-lavras/02",
+    "w": 1088,
+    "h": 1920
+   },
+   {
+    "src": "/projetos/coliving-lavras/03",
+    "w": 1132,
+    "h": 1920
+   }
+  ]
+ },
+ {
+  "slug": "fazenda-houston",
+  "categoria": "residencial",
+  "titulo": "Fazenda Houston",
+  "ano": "",
+  "local": "Houston, EUA",
+  "area": "320 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/fazenda-houston/01",
+   "w": 1600,
+   "h": 893
+  },
+  "fotos": [
+   {
+    "src": "/projetos/fazenda-houston/02",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/projetos/fazenda-houston/03",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/projetos/fazenda-houston/04",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/fazenda-houston/05",
+    "w": 1600,
+    "h": 958
+   },
+   {
+    "src": "/projetos/fazenda-houston/06",
+    "w": 1600,
+    "h": 958
+   }
+  ]
+ },
+ {
+  "slug": "smart-life",
+  "categoria": "incorporacao",
+  "titulo": "Edifício Smart Life",
+  "ano": "",
+  "local": "Salvador, BA",
+  "area": "840 m²",
+  "status": "Estudo de Viabilidade",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/smart-life/01",
+   "w": 1600,
+   "h": 1600
+  },
+  "fotos": [
+   {
+    "src": "/projetos/smart-life/02",
+    "w": 1600,
+    "h": 2143
+   },
+   {
+    "src": "/projetos/smart-life/03",
+    "w": 1600,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "slug": "rios-de-salvador",
+  "categoria": "urbanismo",
+  "titulo": "Requalificação dos Rios Urbanos de Salvador",
+  "ano": "2015-2020",
+  "local": "Salvador, BA",
+  "area": "196,26 km²",
+  "status": "Projeto de Indicação nº 176/2021",
+  "programa": "Urbanismo",
+  "premio": "Seleção do Pavilhão Time Existence da Bienal Internacional de Veneza 2016",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adalberto Vilela, Andrea Sedona, Federica Monti, Orlando Barros, Stefano Pisanu, Thúlio Rodrigues, Charles Vllmnt, Stefano Pisanu, Michael Thoroe, Laura Kiss, Maria Angélica, Tarcisio Pureza, Eric Cabussu, Luciano Goulart, Lucca Beltrão, Barbára Becatinni, Yan Cunha, Isaac Humaitá, Patrick Nunes, Gabriela Ferreira, Lucas Garboggini, Lucca Beltrão, Maisa Cordeiro, Vaguiner Patricio",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/rios-de-salvador/01",
+   "w": 1600,
+   "h": 893
+  },
+  "fotos": [
+   {
+    "src": "/projetos/rios-de-salvador/02",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/rios-de-salvador/03",
+    "w": 1536,
+    "h": 2752
+   }
+  ]
+ },
+ {
+  "slug": "modhaus",
+  "categoria": "residencial",
+  "titulo": "Modhaus",
+  "ano": "2020",
+  "local": "Ijaci, MG",
+  "area": "120 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "Selecionado para o Guia IAB para a Agenda 2030 e Indicado ao Golden Trezzini Awards 2021",
+  "equipe": "Paula Louzada, Diego Viana",
+  "fotografia": "Pixl Media",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/modhaus/01",
+   "w": 1600,
+   "h": 1247
+  },
+  "fotos": [
+   {
+    "src": "/projetos/modhaus/02",
+    "w": 1600,
+    "h": 1408
+   },
+   {
+    "src": "/projetos/modhaus/03",
+    "w": 1600,
+    "h": 703
+   },
+   {
+    "src": "/projetos/modhaus/04",
+    "w": 1600,
+    "h": 1408
+   },
+   {
+    "src": "/projetos/modhaus/05",
+    "w": 1600,
+    "h": 1408
+   },
+   {
+    "src": "/projetos/modhaus/06",
+    "w": 1600,
+    "h": 1247
+   },
+   {
+    "src": "/projetos/modhaus/07",
+    "w": 1600,
+    "h": 1144
+   }
+  ]
+ },
+ {
+  "slug": "secis",
+  "categoria": "institucional",
+  "titulo": "Sede da SECIS",
+  "ano": "2018-2020",
+  "local": "Salvador, BA",
+  "area": "1.560 m²",
+  "status": "Construído",
+  "programa": "Institucional, retrofit",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky",
+  "fotografia": "Diego Viana Gomes",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/secis/01",
+   "w": 1600,
+   "h": 2400
+  },
+  "fotos": [
+   {
+    "src": "/projetos/secis/02",
+    "w": 1600,
+    "h": 2400
+   }
+  ]
+ },
+ {
+  "slug": "mod-lar-2",
+  "categoria": "residencial",
+  "titulo": "Mod Lar 2",
+  "ano": "2019",
+  "local": "Belmonte, BA",
+  "area": "50 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada Diego Viana Gomes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/mod-lar-2/01",
+   "w": 1600,
+   "h": 1600
+  },
+  "fotos": [
+   {
+    "src": "/projetos/mod-lar-2/02",
+    "w": 1421,
+    "h": 1421
+   }
+  ]
+ },
+ {
+  "slug": "modu-lar",
+  "categoria": "residencial",
+  "titulo": "Modu Lar",
+  "ano": "2019",
+  "local": "Chapada Diamantina, BA",
+  "area": "50 m²",
+  "status": "Em desenvolvimento",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Paula Louzada, Diego Viana Gomes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/modu-lar/01",
+   "w": 1600,
+   "h": 1600
+  },
+  "fotos": [
+   {
+    "src": "/projetos/modu-lar/02",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/modu-lar/03",
+    "w": 1600,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "slug": "ottawa",
+  "categoria": "residencial",
+  "titulo": "Casa Ottawa",
+  "ano": "2019",
+  "local": "Ottawa, Canadá",
+  "area": "210 m²",
+  "status": "Concurso Internacional Fechado",
+  "programa": "Residencial",
+  "premio": "3º Lugar Concurso Privado",
+  "equipe": "Paula Louzada, Diego Viana, Fran Selvatti",
+  "fotografia": "Pixl Media",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/ottawa/01",
+   "w": 1600,
+   "h": 1250
+  },
+  "fotos": [
+   {
+    "src": "/projetos/ottawa/02",
+    "w": 1536,
+    "h": 2752
+   },
+   {
+    "src": "/projetos/ottawa/03",
+    "w": 1600,
+    "h": 1250
+   },
+   {
+    "src": "/projetos/ottawa/04",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/ottawa/08",
+    "w": 1199,
+    "h": 907
+   },
+   {
+    "src": "/projetos/ottawa/09",
+    "w": 1199,
+    "h": 907
+   },
+   {
+    "src": "/projetos/ottawa/10",
+    "w": 1199,
+    "h": 907
+   }
+  ]
+ },
+ {
+  "slug": "colabore",
+  "categoria": "institucional",
+  "titulo": "Centro de Inovação Municipal COLABORE",
+  "ano": "2017-2019",
+  "local": "Salvador, BA",
+  "area": "700 m²",
+  "status": "Construído",
+  "programa": "Institucional",
+  "premio": "Selecionado para o Guia IAB para a Agenda 2030 e Indicado ao Golden Trezzini Awards 2021",
+  "equipe": "Diego Viana, Saul Kaminsky, Gabriela Ferreira, Lucas Garboggini, Lucca Beltrão, Maisa Cordeiro, Tarcísio Pureza, Vaguiner Patricio",
+  "fotografia": "Diego Viana",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "Fomos contactados para pensar um equipamento que transcende a simples função de abrigar um centro de inovação, abrindo espaço para a colaboração interdisciplinar dentro do Parque da Cidade, em Salvador, Bahia. Essa proposta, em sua essência, emerge da ressignificação de 16 contêineres de 40 pés High Cube, objetos originalmente confinados a uma função de carga que, agora, se transmutam em signos de um novo diálogo comunitário. A análise do terreno, com sua orientação solar, as rotas de circulação já presentes, a ventilação predominante e o sombreamento das árvores, não só informa a localização dos blocos, mas interroga as relações entre o natural e o construído. Ao dispor os contêineres, não buscamos apenas empilhá-los, mas criar um movimento pantográfico que subverte a tradicional verticalidade: os elementos estruturais tornam-se eixos de rotação, abrindo espaços de balanço e ambiguidade, onde o convite para entrar e utilizar o espaço se torna, por si só, um ato de desconstrução e ressignificação das normas arquitetônicas pré-estabelecidas."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/colabore/01",
+   "w": 1600,
+   "h": 1076
+  },
+  "fotos": [
+   {
+    "src": "/projetos/colabore/02",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/colabore/03",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/colabore/04",
+    "w": 1600,
+    "h": 2400
+   },
+   {
+    "src": "/projetos/colabore/05",
+    "w": 1600,
+    "h": 2400
+   },
+   {
+    "src": "/projetos/colabore/06",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/colabore/07",
+    "w": 1600,
+    "h": 1069
+   },
+   {
+    "src": "/projetos/colabore/08",
+    "w": 1600,
+    "h": 2416
+   }
+  ]
+ },
+ {
+  "slug": "corredor-da-vitoria",
+  "categoria": "incorporacao",
+  "titulo": "Edifício Corredor da Vitória",
+  "ano": "2018",
+  "local": "Salvador, BA",
+  "area": "8.400 m²",
+  "status": "Estudo de Viabilidade",
+  "programa": "Comercial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Tarcisio Pureza, Luiz Felipe",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/corredor-da-vitoria/01",
+   "w": 1600,
+   "h": 2844
+  },
+  "fotos": [
+   {
+    "src": "/projetos/corredor-da-vitoria/02",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ {
+  "slug": "horto-de-restinga",
+  "categoria": "institucional",
+  "titulo": "Horto de Restinga da Boca do Rio",
+  "ano": "2018",
+  "local": "Salvador, BA",
+  "area": "15.000 m²",
+  "status": "Estudo de Viabilidade",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/horto-de-restinga/01",
+   "w": 1600,
+   "h": 1195
+  },
+  "fotos": []
+ },
+ {
+  "slug": "ape-tijolinho",
+  "categoria": "interiores",
+  "titulo": "Apê Tijolinho",
+  "ano": "2018",
+  "local": "Salvador, BA",
+  "area": "200 m²",
+  "status": "Construído",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Orlando Barros, Tarcisio Pureza, Lucca Beltrão",
+  "fotografia": "Manuel Sá",
+  "nota": "Ilustração por Lucca Beltrão.",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/ape-tijolinho/01",
+   "w": 1600,
+   "h": 1054
+  },
+  "fotos": [
+   {
+    "src": "/projetos/ape-tijolinho/02",
+    "w": 1600,
+    "h": 833
+   },
+   {
+    "src": "/projetos/ape-tijolinho/03",
+    "w": 1600,
+    "h": 1128
+   },
+   {
+    "src": "/projetos/ape-tijolinho/04",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/ape-tijolinho/05",
+    "w": 1600,
+    "h": 1124
+   },
+   {
+    "src": "/projetos/ape-tijolinho/06",
+    "w": 1600,
+    "h": 1923
+   }
+  ]
+ },
+ {
+  "slug": "loja-eco",
+  "categoria": "interiores",
+  "titulo": "Loja Eco Irrigação e Jardim",
+  "ano": "2017-2018",
+  "local": "Lauro de Freitas, BA",
+  "area": "100 m²",
+  "status": "Construído",
+  "programa": "Comercial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky",
+  "fotografia": "Manuel Sá",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/loja-eco/01",
+   "w": 1600,
+   "h": 1607
+  },
+  "fotos": [
+   {
+    "src": "/projetos/loja-eco/02",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/loja-eco/03",
+    "w": 1600,
+    "h": 2000
+   },
+   {
+    "src": "/projetos/loja-eco/04",
+    "w": 1600,
+    "h": 1106
+   }
+  ]
+ },
+ {
+  "slug": "ivan-brand",
+  "categoria": "residencial",
+  "titulo": "Casa-Ateliê Ivan Brandão",
+  "ano": "2017-2018",
+  "local": "Salvador, BA",
+  "area": "200 m²",
+  "status": "Construída",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Orlando Barros, Tarcisio Pureza, Rebeca Braga",
+  "fotografia": "Manuel Sá",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/ivan-brand/01",
+   "w": 1600,
+   "h": 1067
+  },
+  "fotos": [
+   {
+    "src": "/projetos/ivan-brand/02",
+    "w": 1600,
+    "h": 2000
+   },
+   {
+    "src": "/projetos/ivan-brand/03",
+    "w": 1600,
+    "h": 1102
+   },
+   {
+    "src": "/projetos/ivan-brand/04",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/ivan-brand/05",
+    "w": 1600,
+    "h": 1086
+   },
+   {
+    "src": "/projetos/ivan-brand/06",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/projetos/ivan-brand/07",
+    "w": 1600,
+    "h": 1577
+   },
+   {
+    "src": "/projetos/ivan-brand/08",
+    "w": 1600,
+    "h": 2000
+   },
+   {
+    "src": "/projetos/ivan-brand/09",
+    "w": 1600,
+    "h": 2000
+   },
+   {
+    "src": "/projetos/ivan-brand/10",
+    "w": 1600,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "slug": "agora-tecpark",
+  "categoria": "institucional",
+  "titulo": "Ágora Tecpark",
+  "ano": "2017",
+  "local": "Joinville, SC",
+  "area": "200 m²",
+  "status": "Construído",
+  "programa": "Masterplan urbano",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adele Belitardo, Lucca Beltrão",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/agora-tecpark/01",
+   "w": 1600,
+   "h": 992
+  },
+  "fotos": [
+   {
+    "src": "/projetos/agora-tecpark/02",
+    "w": 1600,
+    "h": 958
+   },
+   {
+    "src": "/projetos/agora-tecpark/03",
+    "w": 1166,
+    "h": 655
+   },
+   {
+    "src": "/projetos/agora-tecpark/04",
+    "w": 1166,
+    "h": 655
+   },
+   {
+    "src": "/projetos/agora-tecpark/05",
+    "w": 1166,
+    "h": 655
+   },
+   {
+    "src": "/projetos/agora-tecpark/06",
+    "w": 1166,
+    "h": 655
+   },
+   {
+    "src": "/projetos/agora-tecpark/07",
+    "w": 1166,
+    "h": 655
+   },
+   {
+    "src": "/projetos/agora-tecpark/08",
+    "w": 1600,
+    "h": 1337
+   },
+   {
+    "src": "/projetos/agora-tecpark/09",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/agora-tecpark/10",
+    "w": 1600,
+    "h": 588
+   },
+   {
+    "src": "/projetos/agora-tecpark/11",
+    "w": 1600,
+    "h": 1088
+   },
+   {
+    "src": "/projetos/agora-tecpark/12",
+    "w": 1600,
+    "h": 2001
+   },
+   {
+    "src": "/projetos/agora-tecpark/13",
+    "w": 1600,
+    "h": 1148
+   }
+  ]
+ },
+ {
+  "slug": "loft-lchaim",
+  "categoria": "interiores",
+  "titulo": "Loft L'Chaim",
+  "ano": "2015",
+  "local": "Salvador, BA",
+  "area": "50 m²",
+  "status": "Construído",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Babbie Becatini, Diego Viana Gomes, Eric Cabussú, Orlando Barros, Saul Kaminsky",
+  "fotografia": "Diego Viana Gomes",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/loft-lchaim/01",
+   "w": 1024,
+   "h": 683
+  },
+  "fotos": [
+   {
+    "src": "/projetos/loft-lchaim/02",
+    "w": 1024,
+    "h": 683
+   },
+   {
+    "src": "/projetos/loft-lchaim/03",
+    "w": 1024,
+    "h": 683
+   },
+   {
+    "src": "/projetos/loft-lchaim/04",
+    "w": 1024,
+    "h": 682
+   },
+   {
+    "src": "/projetos/loft-lchaim/05",
+    "w": 1024,
+    "h": 678
+   },
+   {
+    "src": "/projetos/loft-lchaim/06",
+    "w": 1024,
+    "h": 724
+   },
+   {
+    "src": "/projetos/loft-lchaim/07",
+    "w": 1024,
+    "h": 724
+   }
+  ]
+ },
+ {
+  "slug": "escritorio-de-arquitetura",
+  "categoria": "interiores",
+  "titulo": "Escritório de Arquitetura",
+  "ano": "2015",
+  "local": "Salvador, BA",
+  "area": "200 m²",
+  "status": "Construído",
+  "programa": "Interiores",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Orlando Barros, Eric Cabussu, Adalberto Vilela, Luciano Goulart, Lucca Beltrão",
+  "fotografia": "Manuel Sá",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/escritorio-de-arquitetura/01",
+   "w": 1600,
+   "h": 1067
+  },
+  "fotos": [
+   {
+    "src": "/projetos/escritorio-de-arquitetura/02",
+    "w": 1600,
+    "h": 1148
+   },
+   {
+    "src": "/projetos/escritorio-de-arquitetura/03",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/escritorio-de-arquitetura/04",
+    "w": 1521,
+    "h": 2000
+   },
+   {
+    "src": "/projetos/escritorio-de-arquitetura/05",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/escritorio-de-arquitetura/06",
+    "w": 1400,
+    "h": 1849
+   },
+   {
+    "src": "/projetos/escritorio-de-arquitetura/07",
+    "w": 1600,
+    "h": 1067
+   }
+  ]
+ },
+ {
+  "slug": "anteal",
+  "categoria": "interiores",
+  "titulo": "Incorporadora Anteal",
+  "ano": "2015",
+  "local": "Lauro de Freitas, BA",
+  "area": "50 m²",
+  "status": "Construído",
+  "programa": "Comercial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky",
+  "fotografia": "Manuel Sá",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/anteal/01",
+   "w": 1600,
+   "h": 1141
+  },
+  "fotos": [
+   {
+    "src": "/projetos/anteal/02",
+    "w": 1600,
+    "h": 2000
+   }
+  ]
+ },
+ {
+  "slug": "lmd",
+  "categoria": "residencial",
+  "titulo": "Casa LMD",
+  "ano": "2015",
+  "local": "Dourados, MS",
+  "area": "220 m²",
+  "status": "Em construção",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Equipe Salvador-BA:\nDiego Viana Gomes, Saul Kaminsky, Orlando Barros, Luciano Goulard, Eric Cabussú, Barbára Becatinni\nEquipe Dourados-MS:\nJordano Valota, Maycon Vieira, Tatiane Robrivic, Tatiana Baldasso, Igor Acosta",
+  "fotografia": "Maycon Vieira",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio e Grupo Valota.",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "Situada no coração do Mato Grosso do Sul, em Dourados, é mais do que uma residência: é uma interseção de tempos, geografias e saberes arquitetônicos. Nascida da fusão entre uma família mineira e dois escritórios de arquitetura, um sul-mato-grossense e outro baiano, o projeto se insere na tessitura da miscigenação cultural, onde o diálogo entre referências locais e um design contemporâneo se manifesta em camadas espaciais e materiais."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Implantada em um lote de 12x25m, com 220m² de construção, a residência articula interior e exterior por meio de generosas aberturas que dissolvem limites entre arquitetura e paisagem. O espaço construído torna-se poroso, permitindo que a luz, o vento e a vegetação permeiem o cotidiano. Mas essa permeabilidade não se dá sem critério: estratégias sustentáveis são incorporadas como dispositivos performativos, desde a empena cega que protege do sol poente, à ventilação cruzada que captura os ventos predominantes, passando pelos bolsões de ar gerados pelo pé-direito duplo e suas aberturas zenitais. A redução formal e técnica busca eficiência máxima com o mínimo de material, evocando uma economia de meios sem perder a expressividade arquitetônica."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A materialidade da casa se constrói enquanto narrativa metalinguística—um campo de ressignificações onde materiais industrializados não são meros componentes técnicos, mas operadores poéticos. O mobiliário, parte indissociável do projeto, dissolve a fronteira entre construção e objeto, instaurando um espaço habitável que não é apenas cenário, mas sim extensão da identidade dos moradores. O arquiteto, aqui, transcende o papel de curador de artefatos prêt-à-porter para se reafirmar como criador de gramáticas espaciais."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A estrutura da casa não se fixa em uma completude rígida; ao contrário, sua estética industrial e materialidade neutra sugerem desdobramentos futuros. Como um organismo em permanente metamorfose, os amplos espaços abertos e as vigas metálicas possibilitam expansões, como a ampliação da biblioteca suspensa sobre um piso de chapa perfurada—um espaço vivo, que cresce e se adapta às aquisições intelectuais do morador, traçando um paralelo entre a arquitetura e a construção contínua do conhecimento."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/lmd/01",
+   "w": 1500,
+   "h": 1061
+  },
+  "fotos": [
+   {
+    "src": "/projetos/lmd/02",
+    "w": 1061,
+    "h": 1500
+   },
+   {
+    "src": "/projetos/lmd/03",
+    "w": 1600,
+    "h": 983
+   },
+   {
+    "src": "/projetos/lmd/04",
+    "w": 1600,
+    "h": 919
+   },
+   {
+    "src": "/projetos/lmd/05",
+    "w": 1600,
+    "h": 1002
+   },
+   {
+    "src": "/projetos/lmd/06",
+    "w": 1500,
+    "h": 1061
+   },
+   {
+    "src": "/projetos/lmd/07",
+    "w": 1600,
+    "h": 2263
+   },
+   {
+    "src": "/projetos/lmd/08",
+    "w": 1600,
+    "h": 2263
+   },
+   {
+    "src": "/projetos/lmd/09",
+    "w": 1600,
+    "h": 698
+   },
+   {
+    "src": "/projetos/lmd/10",
+    "w": 1600,
+    "h": 842
+   },
+   {
+    "src": "/projetos/lmd/11",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/lmd/12",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ {
+  "slug": "casa-das-pitangueiras",
+  "categoria": "residencial",
+  "titulo": "Casa das Pitangueiras",
+  "ano": "2014-2015",
+  "local": "Salvador, BA",
+  "area": "1.090 m²",
+  "status": "Projeto",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adalberto Vilela, Charles Vllmnt, Orlando Barros, Stefano Pisanu, Michael Thoroe, Laura Kiss, Maria Angélica",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/casa-das-pitangueiras/01",
+   "w": 1600,
+   "h": 893,
+   "legenda": "Perspectiva 01"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/casa-das-pitangueiras/02",
+    "w": 1600,
+    "h": 1134,
+    "legenda": "Diagramas"
+   },
+   {
+    "src": "/projetos/casa-das-pitangueiras/03",
+    "w": 1600,
+    "h": 1190,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/casa-das-pitangueiras/04",
+    "w": 1600,
+    "h": 893,
+    "legenda": "Main Entrance"
+   },
+   {
+    "src": "/projetos/casa-das-pitangueiras/05",
+    "w": 1600,
+    "h": 1195,
+    "legenda": "Perspectiva 01"
+   },
+   {
+    "src": "/projetos/casa-das-pitangueiras/06",
+    "w": 1600,
+    "h": 1009
+   },
+   {
+    "src": "/projetos/casa-das-pitangueiras/07",
+    "w": 1600,
+    "h": 1009
+   },
+   {
+    "src": "/projetos/casa-das-pitangueiras/08",
+    "w": 1600,
+    "h": 1009
+   },
+   {
+    "src": "/projetos/casa-das-pitangueiras/09",
+    "w": 1600,
+    "h": 1132,
+    "legenda": "Diagrama Sistentável"
+   }
+  ]
+ },
+ {
+  "slug": "pedreira-do-cabula",
+  "categoria": "urbanismo",
+  "titulo": "Requalificação da Pedreira do Cabula",
+  "ano": "2014",
+  "local": "Salvador, BA",
+  "area": "20.000 m²",
+  "status": "Workshop Interno 2014",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adalberto Vilela, Orlando Barros, Stefano Pisanu, Michael Thoroe, Laura Kiss",
+  "fotografia": "",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Sobre a Proposta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Resultado do workshop interno da Urban no ano de 2014, o projeto de requalificação da Pedreira do Cabula buscou indentificar as necessidades do ambiente e da comunidade ao redor em uma antiga pedreira inundada após a subida acidental do lençol freático, resultado de uma escavação mal planejada e propor um projeto de requalificação urbanística de média escala em um dos únicos espaços verdes existentes com grande potencial na região do centro da cidade de Salvador-BA. O workshop contou com uma equipe de arquitetos da Itália, Dinamarca, Hungria e Brasil e teve duração de 5 semanas. Os resultados foram apresentados a equipe do Urban no final de 2014 e o desenvolvimento do projeto objetiva incentivar a prática interna de pesquisa urbana que o escritório desenvolve desde 2012."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Sobre o Projeto"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto se inicia nos estudos das condicionantes da região e parte na definição do desenvolvimento do projeto em 3 fases de intervenção. A primeira intervenção é pontual e define a etapa de requalificação do urbanismo ao redor da lagoa propondo espaços de convivência para as pessoas através da implementação de piers flutuantes, piscinas naturais, plataformas de mergulho, clube de canoagem e áreas de convívio. Nesta etapa também foi definido os espaços necessários para o sistema de tratamento biológico na lagoa através do uso de macrófitas aquáticas flutuantes e submersas com folhas flutuantes. A escolha deste tipo de tratamento biológico busca transformar o meio ambiente específico enriquecendo biologicamente a lagoa, propiciando as condicionantes para o aumento da fauna e flora local."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A segunda fase do projeto contempla a conexão dos espaços mais alto e baixo da pedreira, propondo assim uma escada perimetral na lateral com menor declividade, possibilitando e conectando novos acessos na busca de facilitar a locomoção e transporte dos moradores e visitantes, oferecendo novas possíbilidades de acesso para as avenidas principais. Nesta etapa foi proposto também duas plataformas de observação e uma conexão intermediária com uso de uma tirolesa. A ideia de oferecer espaços funcionais com incentivo ao esporte partiu da compreensão que estas atrações poderiam ampliar o uso do espaço e até possibilitar a gestão do espaço para a própria comunidade no intuido de torna a manutenção mais no ponto de vista da gestão, além de criar possibilidades de novos empregos em uma região muito carente."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A terceira fase do projeto busca a conexão do espaço proposto com a comunidade menos estabilizada ao redor da pedreira, esta estratégia busca incentivar e desenvolver melhorias urbanísticas na área, integrando e não segregando pessoas na busca de uma cidade melhor."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/pedreira-do-cabula/01",
+   "w": 1600,
+   "h": 2461
+  },
+  "fotos": [
+   {
+    "src": "/projetos/pedreira-do-cabula/02",
+    "w": 1600,
+    "h": 828
+   },
+   {
+    "src": "/projetos/pedreira-do-cabula/03",
+    "w": 1600,
+    "h": 2178
+   },
+   {
+    "src": "/projetos/pedreira-do-cabula/04",
+    "w": 1600,
+    "h": 1928
+   },
+   {
+    "src": "/projetos/pedreira-do-cabula/05",
+    "w": 1600,
+    "h": 2178
+   }
+  ]
+ },
+ {
+  "slug": "camara-de-porto-alegre",
+  "categoria": "institucional",
+  "titulo": "Anexo da Câmara Municipal de Porto Alegre",
+  "ano": "2014",
+  "local": "Porto Alegre, RS",
+  "area": "20.000 m²",
+  "status": "Concurso",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adalberto Vilela, Carlos Peres, Orlando Barros, Stefano Pisanu, Michael Thoroe, Laura Kiss",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Da escolha"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A opção pela separação em blocos é parte fundamental do conceito arquitetônico, hierarquizando os usos e permitindo sua ocupação independente. Todos os blocos são essencialmente iguais, ainda que com diferentes dimensões e geometrias."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cada um deles possui um bloco de circulação vertical (três no caso do Bloco 1 devido às dimensões do mesmo) que concentra todos os serviços e instalações necessárias para o bom funcionamento do mesmo, de forma ordenada e optimizando a manutenção predial através de shafts."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Dessa forma liberamos a área restante de cada um dos blocos para os ambientes flexíveis de trabalho, áreas diáfanas com ampla iluminação/ventilação naturais em no mínimo três de suas faces, o que permite um conforto ambiental óptimo no interior dos mesmos. Ainda assim, todas as coberturas (com exceção do Bloco 2 aonde se encontra o heliponto) estão revestidas de argila expandida, ajudando no controle térmico e permitindo a captação das águas pluviais para sua posterior reutilização."
+   },
+   {
+    "tipo": "texto",
+    "texto": "As circulações verticais e outras áreas fechadas da edificação recebem muros vegetais em seu exterior, ajudando ainda mais na criação de um ambiente laboral agradável e reduzindo a necessidade da utilização de máquinas para isso."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Exteriormente os três blocos estão envelopados por uma pele que lhes confere unidade, harmonia com o edifício existente e controle da insolação através de brises móveis de chapas microperfuradas verticais, acoplada à estrutura de forma simples e de fácil execução, aumentando a velocidade da construção e diminuindo erros ou gastos energéticos desnecessários."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Enfim, um projeto pensado para representar os valores de um órgão público, democrático e participativo como é a Câmara Municipal de Porto Alegre, integrado ao seu entorno e criando um conjunto arquitetônico harmónico e uma referência para a cidade."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/camara-de-porto-alegre/01",
+   "w": 1600,
+   "h": 1112
+  },
+  "fotos": [
+   {
+    "src": "/projetos/camara-de-porto-alegre/02",
+    "w": 1600,
+    "h": 1044
+   },
+   {
+    "src": "/projetos/camara-de-porto-alegre/03",
+    "w": 1286,
+    "h": 723
+   },
+   {
+    "src": "/projetos/camara-de-porto-alegre/04",
+    "w": 1600,
+    "h": 1076
+   },
+   {
+    "src": "/projetos/camara-de-porto-alegre/05",
+    "w": 1600,
+    "h": 1048
+   },
+   {
+    "src": "/projetos/camara-de-porto-alegre/06",
+    "w": 1210,
+    "h": 1763
+   },
+   {
+    "src": "/projetos/camara-de-porto-alegre/07",
+    "w": 1600,
+    "h": 758
+   },
+   {
+    "src": "/projetos/camara-de-porto-alegre/08",
+    "w": 760,
+    "h": 561
+   }
+  ]
+ },
+ {
+  "slug": "pavilhao-da-mata-atlantica-pav",
+  "categoria": "institucional",
+  "titulo": "Pavilhão da Mata Atlântica (PAV)",
+  "ano": "2014",
+  "local": "Salvador, BA",
+  "area": "130 m²",
+  "status": "Em projeto",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adalberto Vilela, Andrea Sedona, Federica Monti, Orlando Barros, Stefano Pisanu, Michael Thoroe, Charles Villemont, Maria Angélica, Laura Kiss, Isaac Humaitá, Patrick Nunes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/pavilhao-da-mata-atlantica-pav/01",
+   "w": 1600,
+   "h": 900,
+   "legenda": "Fachada Principal"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica-pav/02",
+    "w": 1600,
+    "h": 1046,
+    "legenda": "Diagrama isométrico"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica-pav/03",
+    "w": 1563,
+    "h": 1506,
+    "legenda": "Planta Baixa e Cobertura"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica-pav/04",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva da entrada dp pavilhão"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica-pav/05",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectivas do interior do pavilhão"
+   }
+  ]
+ },
+ {
+  "slug": "jardim-botanico-salvador",
+  "categoria": "institucional",
+  "titulo": "Jardim Botânico de Salvador",
+  "ano": "2014",
+  "local": "Salvador, BA",
+  "area": "170.000 m²",
+  "status": "Construído",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adalberto Vilela, Andrea Sedona, Federica Monti, Orlando Barros, Stefano Pisanu, Michael Thoroe, Charles Villemont, Maria Angélica, Laura Kiss, Isaac Humaitá, Patrick Nunes",
+  "fotografia": "Diego Viana",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "Abrangendo 160.000m² de uma Mata Atlântica que se revela como um campo de incertezas e significados, o projeto de requalificação do Jardim Botânico de Salvador se impõe como uma intervenção que desestabiliza a dicotomia entre o humano e o natural. Localizado no cerne geográfico da cidade, o complexo científico – que se destina ao estudo, à manutenção e à conservação deste bioma – não se limita a uma mera função utilitária, mas se converte num palco onde o sentido se desdobra e se reinventa. A trilha elevada de 795m, que serpenteia pela mata, funciona como um percurso de deslocamento e deslocamento de sentidos, permitindo ao usuário experienciar a tensão entre a preservação e o inevitável desmatamento que marca a paisagem urbana. A requalificação e ampliação do herbário, com seus 61.000 espécimes vegetais, não apenas inaugura um centro de referência na pesquisa, mas também convoca a uma leitura crítica dos contrastes entre cidade, mata preservada e o abuso da intervenção humana, onde cada intervenção – do pavilhão de observação ao mirante – convida a uma reflexão desconstrutiva sobre o que significa preservar e reinventar."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/jardim-botanico-salvador/01",
+   "w": 1600,
+   "h": 1067
+  },
+  "fotos": [
+   {
+    "src": "/projetos/jardim-botanico-salvador/02",
+    "w": 600,
+    "h": 338,
+    "legenda": "Diagrama de Evolução"
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/03",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Planta de Localização"
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/04",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/05",
+    "w": 1600,
+    "h": 1041,
+    "legenda": "Diagrama de Modelo"
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/06",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Trilha"
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/07",
+    "w": 1600,
+    "h": 2420
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/08",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/09",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/10",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/11",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Acesso Principal"
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/12",
+    "w": 1600,
+    "h": 753
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/13",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/14",
+    "w": 1600,
+    "h": 1007
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/15",
+    "w": 1600,
+    "h": 1001
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/16",
+    "w": 1600,
+    "h": 1107
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/17",
+    "w": 1600,
+    "h": 981
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/18",
+    "w": 1600,
+    "h": 367
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/19",
+    "w": 1600,
+    "h": 1212
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/20",
+    "w": 1600,
+    "h": 994
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/21",
+    "w": 1600,
+    "h": 1041
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/22",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/23",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/24",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/25",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/26",
+    "w": 1600,
+    "h": 2400
+   },
+   {
+    "src": "/projetos/jardim-botanico-salvador/27",
+    "w": 1600,
+    "h": 1067
+   }
+  ]
+ },
+ {
+  "slug": "sindicato-dos-engenheiros-rs",
+  "categoria": "institucional",
+  "titulo": "Anexo do Sindicato dos Engenheiros do Rio Grande do Sul",
+  "ano": "2014",
+  "local": "Porto Alegre, RS",
+  "area": "15.922 m²",
+  "status": "Concurso, 4º lugar",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adalberto Vilela, Andrea Sedona, Federica Monti, Orlando Barros, Stefano Pisanu, Thúlio Rodrigues\nJaime Sanahuja Asociados (ES): Carlos Paiva Corral Perles, Marta Cereceda Castro, Fidel Saez",
+  "fotografia": "",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "Programa Arquitetônico como Base de evolução do projeto."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto proposto para a ampliação e expansão da sede do sindicato dos engenheiros do Rio Grande do Sul – SENGE-RS – em Porto Alegre, representa a oportunidade de criar um espaço aberto à sociedade que transmita o carácter democrático a participativo dessa instituição. A óbvia necessidade de manter a edificação existente com o mínimo possível de intervenção – posto que se encontra em perfeito estado e representa a imagem do sindicato – serviu como pauta na definição do partido arquitetônico. Propor um desenho que conectasse o edifício existente com o novo gerando vazios de espaço público e novos eixos de circulação e articulação entre o conjunto e o bairro. A diluição de fronteiras entre o público e o privado permite ao pedestre transitar fluidamente entre a escala da cidade e a escala local, suavizando o impacto que o bloco poderia gerar sobre o entorno imediato."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O caracter do programa estimula a criação de um espaço que, apesar de privado, tenha acentuado caracter urbano em seu interior e que também seja indutor do desenvolvimento urbano do seu entorno, permitindo maior união entre o bairro residencial de Menino Deus e o comercial Azenha. Assim como os novos empreendimentos da região, o projeto deve servir como um polo de desenvolvimento para a desejada diversificação de usos tanto de economia quanto da população do bairro."
+   },
+   {
+    "tipo": "texto",
+    "texto": "No primeiro pavimento estão localizados o auditório, a biblioteca, e a área para eventos, além de ter conexão direta com o edifício sede atual do SENGE-RS. No segundo e terceiro pavimentos estão as salas de aula em si, espaços modulares que permitem a união de salas de acordo com as necessidades. Cada pavimento do volume da base possui uma geometria característica, criando coberturas ajardinadas, terraços e permitindo acesso à luz e ventilação naturais, garantindo assim um ambiente agradável aos usuários. A grande ocupação da base em planta ajuda ainda a diminuir o problema que representam as duas empenas cegas (edifício atual do SENGE-RS e edifício vizinho) diminuindo sua área e apropriando-nos das mesmas como elementos conformadores dos espaços."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O quarto pavimento representa a união entre a base do nosso projeto e a torre propriamente dita. Esse espaço de transição foi imaginado como uma separação necessária de usos, indo do mais público ao mais privado, e servindo como um “colchão entre eles. Para esse espaço aberto apresentamos como proposta a criação de um berçár o/jardim de infância para os filhos dos funcionários e associados ao SENGE-RS, aproveitando assim as amplas cobertas transitáveis que esse andar oferece e aumentando a qualidade de vida dos usuários."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A partir do quinto pavimento nos encontramos com a torre propriamente dita, composta de um volume retangular implantado no eixo norte-sul, paralelo ao às duas edificações vizinhas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Essa orientação, além de melhorar sensivelmente o conforto ambiental do conjunto através das proteções solares da fachada e da ventilação natural, permite acesso às magníficas vistas desde os andares mais altos da mesma. Para diminuir a sensação monolítica desse bloco e fazer um interessante jogo com o escalonamento da base, as plantas estão deslocadas entre si, provocando um movimento de fachada que, junto à composição da mesma, reafirma as caracteristicas de um espaço interessante e criativo. Os dois primeiros pavimentos da torre albergam as salas de trabalho /escritório virtual, e os quatro últimos estão destinados à área de co-working. Esses dois usos estão separados por um pavimento aberto e diáfano aonde foi proposta a área de convivência, um pavimento completo com uma proposta lúdico-criativa de compartilhamento de informações e aproximação das pessoas num ambiente descontraído e propício aos acercamentos. Na cobertura da torre está localizada a área técnica."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/sindicato-dos-engenheiros-rs/01",
+   "w": 1600,
+   "h": 900,
+   "legenda": "Perspectiva do Terraço"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/02",
+    "w": 600,
+    "h": 311,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/03",
+    "w": 1600,
+    "h": 1522,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/04",
+    "w": 1600,
+    "h": 3021,
+    "legenda": "Perspectiva Geral"
+   },
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/05",
+    "w": 1600,
+    "h": 2792,
+    "legenda": "Planta Pav. Terreo e 1º"
+   },
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/06",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva do Átrio Central"
+   },
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/07",
+    "w": 1600,
+    "h": 873,
+    "legenda": "Etapas de construção"
+   },
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/08",
+    "w": 1063,
+    "h": 598,
+    "legenda": "Salas de Coworking"
+   },
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/09",
+    "w": 1237,
+    "h": 1164,
+    "legenda": "Diagrama Sustentável"
+   },
+   {
+    "src": "/projetos/sindicato-dos-engenheiros-rs/10",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Auditório"
+   }
+  ]
+ },
+ {
+  "slug": "parklet-salvador",
+  "categoria": "urbanismo",
+  "titulo": "Parklet Salvador",
+  "ano": "2014",
+  "local": "Diversos",
+  "area": "10 m²",
+  "status": "Projeto",
+  "programa": "Urbano",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Aguiar, Saul Kaminsky, Alejandra Rosales, Gabriela Otremba. Stefano Pisanu",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "O que é um parklet"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Parklet ou zona verde é um pequeno espaço que serve como uma extensão da calçada para proporcionar conforto e espaço verde para as pessoas que utilizam a rua. É tipicamente do tamanho de uma vaga de automóvel medindo 2,50x5,00m."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Estas estruturas são destinados as pessoas e devem oferecer um lugar para poder parar, sentar e descansar enquanto são apreciadas atividades de rua. Parklets são construídos a partir de materiais semi-permanentes e são instalados de uma forma que não requer uma re-configuração da via ou o emprego de concreto."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fenômeno recente nas cidades os parklets tem alta aceitação da população local e quase sempre permanecem mais tempo do que o estimado, transformando espaços pouco utilizados, ou de estacionamento de automóveis em espaços agradáveis e democráticos."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/parklet-salvador/01",
+   "w": 960,
+   "h": 641
+  },
+  "fotos": [
+   {
+    "src": "/projetos/parklet-salvador/02",
+    "w": 960,
+    "h": 641
+   },
+   {
+    "src": "/projetos/parklet-salvador/03",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/parklet-salvador/04",
+    "w": 1600,
+    "h": 1508
+   },
+   {
+    "src": "/projetos/parklet-salvador/05",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/parklet-salvador/06",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Diegrama de Montagem"
+   },
+   {
+    "src": "/projetos/parklet-salvador/07",
+    "w": 1600,
+    "h": 893,
+    "legenda": "Perspectiva Geral"
+   },
+   {
+    "src": "/projetos/parklet-salvador/08",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Geral 02"
+   },
+   {
+    "src": "/projetos/parklet-salvador/09",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Geral 03"
+   },
+   {
+    "src": "/projetos/parklet-salvador/10",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Geral 04"
+   },
+   {
+    "src": "/projetos/parklet-salvador/11",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Geral 05"
+   }
+  ]
+ },
+ {
+  "slug": "pavilhao-da-mata-atlantica",
+  "categoria": "institucional",
+  "titulo": "Pavilhão da Mata Atlântica (JBA)",
+  "ano": "2014",
+  "local": "Salvador, BA",
+  "area": "130 m²",
+  "status": "Em projeto",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Saul Kaminsky, Adalberto Vilela, Andrea Sedona, Federica Monti, Orlando Barros, Stefano Pisanu, Michael Thoroe, Charles Villemont, Maria Angélica, Laura Kiss, Isaac Humaitá, Patrick Nunes",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/pavilhao-da-mata-atlantica/01",
+   "w": 1600,
+   "h": 896
+  },
+  "fotos": [
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/02",
+    "w": 600,
+    "h": 338,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/03",
+    "w": 1600,
+    "h": 607,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/04",
+    "w": 1600,
+    "h": 896,
+    "legenda": "Perspectiva Geral 02"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/05",
+    "w": 1600,
+    "h": 607,
+    "legenda": "Planta Baixa Pavimento Téreo"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/06",
+    "w": 1600,
+    "h": 607,
+    "legenda": "Planta Baixa Primeiro Pavimento"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/07",
+    "w": 1600,
+    "h": 948,
+    "legenda": "Perspectiva Geral"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/08",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva do Interior 01"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/09",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva do Interior 02"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/10",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva da Cobertura"
+   },
+   {
+    "src": "/projetos/pavilhao-da-mata-atlantica/11",
+    "w": 1600,
+    "h": 1087,
+    "legenda": "Diagrama de Sustentabilidade"
+   }
+  ]
+ },
+ {
+  "slug": "casa-pre-fabricada-brk",
+  "categoria": "residencial",
+  "titulo": "Casa Pré-Fabricada BRK",
+  "ano": "2013",
+  "local": "Marechal Deodoro, AL",
+  "area": "60 m²",
+  "status": "Projeto",
+  "programa": "Habitacional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Aguiar, Saul Kaminsky, Gabriela Otremba, Patrick Nunes, Laura Kiss",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "ARQUITETURA"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sobre."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para o processo volumétrico desenvolvemos uma tipologia habitacional contemporânea resultado da união de dois volumes conhecidos na arquitetura brasileira. O primeiro o volume moderno com linhas horizontalizadas e o segundo o modelo da casa regional presente no imaginário da população com telhado em duas águas, pé direito elevado e quintal."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Optamos para a concepção estrutural da edificação desenvolver volumes adaptáveis utilizando para isso um padrão modular de 1.38x4.00m (detalhe na prancha 4) reduzindo cargas e possibilitando o transporte da casa em segmentos para e possibilidades de ampliação."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Módulo Central."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O design do módulo central desenvolvido para o projeto tem como principal objetivo permitir ao morador maximizar o uso dos espaços, reduzir custos com estruturas fixas e possibilitar alterações de maneira rápida com menor custo e sem a necessidade de geração de resíduos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Assim, para o desenvolvimento do módulo foi proposto um objeto único horizontalizado de estrutura rígida com perfis estruturais em PVC revestidos e acabados com madeira laminada."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Optou-se em inserir no módulo diversas opções de lay-out possibilitando ao morador praticidade e opções para uso no dia-a-dia contando com uma mesa dobrável e expansiva para até 5 cadeiras, estantes deslizantes sentido sala e corredor, bar retrátil junto ao sofá e um espaço para serviço acessado no lado exterior da casa por uma porta camarão."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/casa-pre-fabricada-brk/01",
+   "w": 1600,
+   "h": 853,
+   "legenda": "Perspectiva Fachada 02"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/02",
+    "w": 600,
+    "h": 280,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/03",
+    "w": 424,
+    "h": 677,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/04",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Geral"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/05",
+    "w": 1600,
+    "h": 452
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/06",
+    "w": 1383,
+    "h": 816,
+    "legenda": "Planta Baixa Pavimento Térreo"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/07",
+    "w": 1600,
+    "h": 563
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/08",
+    "w": 1600,
+    "h": 973,
+    "legenda": "Perspectiva Fachada 03"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/09",
+    "w": 744,
+    "h": 549,
+    "legenda": "Detalhe do módulo central"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/10",
+    "w": 1189,
+    "h": 669,
+    "legenda": "Perspectiva Interna"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/11",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Fachada 04"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/12",
+    "w": 981,
+    "h": 417,
+    "legenda": "Corte 01"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/13",
+    "w": 1043,
+    "h": 434,
+    "legenda": "Corte 02"
+   },
+   {
+    "src": "/projetos/casa-pre-fabricada-brk/14",
+    "w": 1095,
+    "h": 644,
+    "legenda": "Diagrama de Sustentabilidade"
+   }
+  ]
+ },
+ {
+  "slug": "mini-model-expo",
+  "categoria": "interiores",
+  "titulo": "Mini Model Expo",
+  "ano": "2013",
+  "local": "Salvador, BA",
+  "area": "35 m²",
+  "status": "Exposição",
+  "programa": "",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Gabriela Otremba, Patrick Nunes, Luciano Goulart, Isac Humaitá, Yan Cunha, Laura Kiss",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/mini-model-expo/01",
+   "w": 926,
+   "h": 617,
+   "legenda": "Vista 05"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/mini-model-expo/02",
+    "w": 926,
+    "h": 617,
+    "legenda": "Vista 01"
+   },
+   {
+    "src": "/projetos/mini-model-expo/03",
+    "w": 926,
+    "h": 617,
+    "legenda": "Montagem01"
+   },
+   {
+    "src": "/projetos/mini-model-expo/04",
+    "w": 926,
+    "h": 617,
+    "legenda": "Vista 02"
+   },
+   {
+    "src": "/projetos/mini-model-expo/05",
+    "w": 617,
+    "h": 926,
+    "legenda": "Vista 03"
+   },
+   {
+    "src": "/projetos/mini-model-expo/06",
+    "w": 926,
+    "h": 617,
+    "legenda": "Vista 04"
+   },
+   {
+    "src": "/projetos/mini-model-expo/07",
+    "w": 617,
+    "h": 926,
+    "legenda": "Vista 06"
+   },
+   {
+    "src": "/projetos/mini-model-expo/08",
+    "w": 926,
+    "h": 617,
+    "legenda": "Vista 07"
+   },
+   {
+    "src": "/projetos/mini-model-expo/09",
+    "w": 926,
+    "h": 617,
+    "legenda": "Vista 08"
+   },
+   {
+    "src": "/projetos/mini-model-expo/10",
+    "w": 926,
+    "h": 617,
+    "legenda": "Vista 09"
+   }
+  ]
+ },
+ {
+  "slug": "sinagoga-campinas",
+  "categoria": "institucional",
+  "titulo": "Sinagoga Beit Chabad Campinas",
+  "ano": "2013",
+  "local": "Campinas, SP",
+  "area": "1.710 m²",
+  "status": "Projeto",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Aguiar, Saul Kaminsky, Yan Cunha, Luciano Goulart, Isac Humaitá, Laura Kiss",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Sobre"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A Proposta para a Sinagoga do Beit Chabad Campinas foi desenvolvida com objetivo de projetar uma edificação de uso religioso e cultural judaico na cidade de Campinas a 96 km da cidade de São Paulo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A ideia principal do projeto foi desenvolver uma edificação de destaque e ao mesmo tempo de respeito à vizinhança existente, abrigando o programa de sinagoga (uso religioso judaico) e centro cultural voltado a um público de maioria jovem que mora ou estuda em uma das várias universidades da cidade de Campinas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto levou em consideração o potencial da cidade de Campinas como polo tecnológico e sustentável propondo uma edificação que mistura a tradição milenar da cultura judaica com design contemporâneo e tecnologias sustentáveis."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "O Projeto"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para a concepção do projeto arquitetônico foi proposto um volume único de formato horizontalizado disposto no lote de aproximadamente 1000m²."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Após a disposição do volume geral, optou-se por dividir a estrutura em 9 módulos substituindo alguns volumes fechados por espaços abertos no intuito de criar múltiplas perspectivas propondo ao usuário sensação de liberdade e conforto dentro da edificação."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A proposta quebra com a tipologia comum utilizada para construções religiosas judaicas, propondo uma edificação de concreto revestida por uma pele com finas lâminas de madeira e grandes esquadrias com brises metálicos da cor branca permitindo a entrada da luz e o melhor aproveitamento da ventilação dominante durante todo o dia."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O programa arquitetônico enxuto mas com espaços amplos permite à edificação estar sempre em constante evolução adaptando-se aos novos usos da comunidade local."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Levando em consideração os aspectos de vizinhança, o projeto propõe para o fechamento frontal do lote um muro de concreto reforçado revestido por brises de madeira e controle de entrada através de um portão metálico com guarita de segurança. Optou-se por não encostar o fechamento frontal no passeio, cedendo assim um espaço de 1,00m para a rua criando um pequeno jardim externo permitindo uma relação mais humana com as pessoas e de menor impacto com a vizinhança."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Do Programa"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O programa arquitetônico da edificação conta no pavimento térreo com: espaço religioso que abrigará o programa da Sinagoga, em formato de “U” com capacidade para 90 pessoas, espaço de apoio para realização do “Kidush”, cozinha industrial seguindo as recomendações da lei judaica de preparo dos alimentos, amplo salão multiuso para eventos e descanso, hospedarias com suíte individual para “Shabat”, “Mickvé”, salas de administração e espaço de exposição temporária para o centro cultural."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para o primeiro pavimento foi proposto o programa arquitetônico referente a: biblioteca, centro de estudos judaicos, duas salas multiuso, plateia de apoio a sinagoga e uma segunda hospedaria de apoio ao rabino local e sua família."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Todos os pavimentos da edificação contam com sanitários masculino, feminino e para PNE (Portadores de Necessidades Especiais). Também foram dispostos nos pavimentos um elevador e uma pequena sala de apoio."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O acesso à cobertura será possível pelo elevador e por uma escada independente locada no centro da edificação próxima aos sanitários. Na cobertura os usuários poderão desenvolver atividades de reunião de grupo, ver projeções no telão, desenvolver atividades para crianças ou apenas apreciar a paisagem ao redor."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Estratégias Sustentáveis."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A edificação projetada dispõe de diversas estratégias sustentáveis para melhor eficiência energética e conforto térmico, assim o projeto proposto contará com tecnologias para captação de água pluvial no auxílio a jardinagem e limpeza das áreas comuns, sistemas geradores de energia alternativa através de placas fotovoltáicas e turbinas eólicas de eixo horizontal na cobertura, aproveitamento da ventilação cruzada, revestimento externo com pequenas lâminas de madeira reduzindo a carga térmica direta na edificação, grandes aberturas internas permitindo o maior aproveitamento da luz natural e uma cobertura vegetal."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/sinagoga-campinas/01",
+   "w": 1600,
+   "h": 900,
+   "legenda": "Perspectiva Geral 02"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/sinagoga-campinas/02",
+    "w": 600,
+    "h": 338,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/03",
+    "w": 1600,
+    "h": 1132,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/04",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Geral"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/05",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva do Interior 01"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/06",
+    "w": 1600,
+    "h": 1132,
+    "legenda": "Planta Baixa Pavimento Téreo"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/07",
+    "w": 1600,
+    "h": 1132,
+    "legenda": "Planta Baixa Primeiro Pavimento"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/08",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva do Átrio"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/09",
+    "w": 1600,
+    "h": 899
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/10",
+    "w": 1600,
+    "h": 899
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/11",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva da Cobertura"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/12",
+    "w": 1600,
+    "h": 869,
+    "legenda": "Diagrama de Sustentabilidade"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/13",
+    "w": 1600,
+    "h": 766,
+    "legenda": "Perspectiva do Interior 02"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/14",
+    "w": 1600,
+    "h": 637,
+    "legenda": "Corte 01"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/15",
+    "w": 1600,
+    "h": 1112,
+    "legenda": "Corte 02"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/16",
+    "w": 1282,
+    "h": 854,
+    "legenda": "Maquete"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/17",
+    "w": 1282,
+    "h": 854,
+    "legenda": "Maquete"
+   },
+   {
+    "src": "/projetos/sinagoga-campinas/18",
+    "w": 1282,
+    "h": 854,
+    "legenda": "Maquete"
+   }
+  ]
+ },
+ {
+  "slug": "casa-patio",
+  "categoria": "residencial",
+  "titulo": "Casa Pátio",
+  "ano": "2013",
+  "local": "Chapada Diamantina, Lençóis, BA",
+  "area": "610 m²",
+  "status": "Projeto",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Yan Cunha, Luciano Goulart, Isac Humaitá",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/casa-patio/01",
+   "w": 1600,
+   "h": 915,
+   "legenda": "Perspectiva Fachada 02"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/casa-patio/02",
+    "w": 600,
+    "h": 360,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/casa-patio/03",
+    "w": 1600,
+    "h": 1290,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/casa-patio/04",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Fachada 06"
+   },
+   {
+    "src": "/projetos/casa-patio/05",
+    "w": 1600,
+    "h": 1290,
+    "legenda": "Planta Baixa Pavimento Téreo"
+   },
+   {
+    "src": "/projetos/casa-patio/06",
+    "w": 1600,
+    "h": 1290,
+    "legenda": "Planta Baixa Primeiro Pavimento"
+   },
+   {
+    "src": "/projetos/casa-patio/07",
+    "w": 1600,
+    "h": 901,
+    "legenda": "Perspectiva Fachada 01"
+   },
+   {
+    "src": "/projetos/casa-patio/08",
+    "w": 1600,
+    "h": 851,
+    "legenda": "Perspectiva Fachada 03"
+   },
+   {
+    "src": "/projetos/casa-patio/09",
+    "w": 1473,
+    "h": 2658,
+    "legenda": "Diagrama"
+   },
+   {
+    "src": "/projetos/casa-patio/10",
+    "w": 1600,
+    "h": 1200,
+    "legenda": "Diagrama de Sustentabilidade"
+   },
+   {
+    "src": "/projetos/casa-patio/11",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Fachada 04"
+   },
+   {
+    "src": "/projetos/casa-patio/12",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Fachada 05"
+   },
+   {
+    "src": "/projetos/casa-patio/13",
+    "w": 1600,
+    "h": 518,
+    "legenda": "Corte 01"
+   },
+   {
+    "src": "/projetos/casa-patio/14",
+    "w": 1600,
+    "h": 716,
+    "legenda": "Corte 02"
+   },
+   {
+    "src": "/projetos/casa-patio/15",
+    "w": 1600,
+    "h": 738,
+    "legenda": "Maquete"
+   }
+  ]
+ },
+ {
+  "slug": "estacao-antartica",
+  "categoria": "institucional",
+  "titulo": "Estação Antártica Comandante Ferraz",
+  "ano": "2013",
+  "local": "Antártida",
+  "area": "5.760 m²",
+  "status": "Concurso Nacional",
+  "programa": "",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Yan Cunha, Luciano Goulart",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Sobre a proposta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Intervir em um ecossistema tão complexo e ao mesmo tempo, tão distante da realidade dos arquitetos e engenheiros de todo o mundo, faz com que o projeto da EACF seja ao mesmo tempo complexo e desafiador."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Partindo da própria paisagem tão singular da Antártica e de um programa complexo e extenso proposto para o mesmo, a proposta buscou principalmente compreender as relações já existentes do homem e da natureza. Partindo do princípio que a ideia fundamental do projeto é antes de tudo renovar a relação do Brasil com seu ambiente Antártico a proposta buscou quebrar com as tipologias existente se atendo apenas em três princípios fundamentais, estes: Respeitar as legislações pertinentes do uso do solo; Diminuir Impactos através de tecnologias e Promover a relação homem natureza."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Estes pontos definem o conceito empregado nas escolhas técnicas / estéticas do projeto que de maneira conceitual buscou redefinir o status atual do plano diretor adotado para a implantação da EACF. Partindo do princípio de promoção homem - natureza, deu-se início a concepção do Bloco 01 e 02 inserindo uma estrela estilizada em forma pentagonal representando os estados brasileiros. Para este espaço foi proposto o programa referente a área social. A área social tem função de conectar toda a base que se desenvolve pelos lados sendo destinados 03 para os volumes privativos e 02 para os volumes de serviços. O bloco 02 referente às áreas de Operação/ Manutenção se desenvolve a baixo do bloco 01 permitindo o pleno funcionamento desta unidade autônoma."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Sobre o design da edificação"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A escolha do formato em estrela possibilita que a edificação tenha maior eficiência nos aspectos relativos à redução do consumo energético propiciando maior incidência e a absorção de luz solar, melhor conexão de espaços, permitindo rapidez no deslocamento de pessoas e materiais através das alas, rápida evacuação em caso de incêndio ou problemas na base, vistas dinâmicas do exterior possível pela inclinação das e por fim e não menos importante maior integração com a península possibilitada através de suas cinco entradas distintas, reservadas a: Pessoas, Cargas, Máquinas, Água/Resíduos e Energia."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O design escolhido para a base permite a edificação uma maior eficiência contra a ação do vento e do acumulo de neve, muito presente no ano inteiro e em especial no inverno. Para isto a edificação recebeu inclinações na cobertura e foi sutilmente levantada a apenas 40 cm do solo antártico. Também optou-se em aplicar curvas nas superfícies superiores e inferiores da edificação, a fim de possibilitar maior aerodinâmica à forma."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sabendo do acumulo de neve no inverno, a edificação previu no volume inferior, espaço referente ao bloco 02 janelas mais altas na altura de 1,50m do piso da base em um total de 2,25m ( 0,40+0,30+1,50m ) do solo antártico."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Aspectos técnicos adotados"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Embora a composição formal das edificações sejam diferentes ( Bloco 01 e Bloco 02 com formato em estrela de 5 pontas; Bloco 03 com formato de cruz e as unidades isoladas com design horizontal ) a estética do conjunto é conseguido através do uso de um revestimento comum a todas as unidades. Este revestimento é também a camada que permite as estações eficiência higrotérmica, acústica e lumínica."
+   },
+   {
+    "tipo": "texto",
+    "texto": "No constante a geração de energia optou-se em transformar as estações em unidades mais autônomas possíveis objetivando eficiência e interdependência das unidades, assim caso uma unidade tenha problema se reduzirá o impacto nas outras unidades. O processo de geração de energia escolhido para as estações foi um misto de energia proveniente do Bio Disel e energia elétrica através de placas fotovoltaicas sobre as unidades e turbinas eólicas. O sistema será gerido pela central de Smart-Grid que buscará equilibrar a melhor fonte de energia sendo esta estocada em baterias no setor de geração. Para diminuir o impacto da emissão de carbono proveniente do Bio Disel, foi criado um sistema de filtros múltiplos para tratamento dos vapores antes da saída da base."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Em relação ao destino dos resíduos sólidos da base, foi proposto uma central de armazenamento e tratamento dentro da própria base. Os resíduos provenientes do esgotamento serão tratados em filtros especiais e reutilizados na própria alimentação da base."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Foram proposto no projeto cinco saídas de emergência buscando uma evacuação total de pessoal em caso de incêndio em no máximo 5 minutos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A fim de aproveitar ao máximo o potencial da iluminação natural reduzindo os custos com iluminação artificial, foram criadas janelas com folhas triplas em todos os módulos das alas, além de uma grande cobertura central com membrana mista de PTFE e ETFE sobre estrutura treliçada de aço carbono tubular. Esta membrana é fundamental para a redução custo energético e oferece conforto visual aos usuários da base."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Sistema de Logística"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para a elaboração do sistema de logística levou-se em consideração os altos custos de transporte e a dificuldade de mão de obra para processos complexos na montagem e manutenção da EACF."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Assim optou-se por um sistema modulável em dois padrões ( módulo com sanitário 42 unidades e módulo sem sanitário 81 unidades ) com tamanho padrão de 3,00m x 4,00m e H= 3,30m."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Os módulos serão produzidos no Brasil e tem estrutura leve em aço carbono e já contem todos os equipamentos, tubulações, sistemas elétricos e acabamentos necessários."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Para a montagem foi proposto em sistema em três etapas"
+   },
+   {
+    "tipo": "texto",
+    "texto": "01- transporte via balsa do navio para o solo antártico; 02- Içamento mecânico com trator de guindaste. 03- Disposição na estrutura principal com trator de guindaste."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A ideia deste sistema permitirão que todos os módulos sejam montados em no máximo 30 dias, possibilitando o não comprometimento desta etapa com as outras etapas de montagem, assim enquanto uma ala estará sendo montada, outra poderá esta em fase de estrutura ou acabamento."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/estacao-antartica/01",
+   "w": 1600,
+   "h": 893,
+   "legenda": "Perspectiva Laboratórios"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/estacao-antartica/02",
+    "w": 1600,
+    "h": 893,
+    "legenda": "Perspectiva Geral"
+   },
+   {
+    "src": "/projetos/estacao-antartica/03",
+    "w": 600,
+    "h": 338,
+    "legenda": "Evolução do Programa"
+   },
+   {
+    "src": "/projetos/estacao-antartica/04",
+    "w": 600,
+    "h": 338,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/estacao-antartica/05",
+    "w": 600,
+    "h": 288,
+    "legenda": "Perspectiva Interna"
+   },
+   {
+    "src": "/projetos/estacao-antartica/06",
+    "w": 1600,
+    "h": 2037,
+    "legenda": "Planta Baixa Pavimento Téreo"
+   },
+   {
+    "src": "/projetos/estacao-antartica/07",
+    "w": 1600,
+    "h": 2058,
+    "legenda": "Planta Baixa Primeiro Pavimento"
+   },
+   {
+    "src": "/projetos/estacao-antartica/08",
+    "w": 1600,
+    "h": 421,
+    "legenda": "Diagrama de Logística"
+   },
+   {
+    "src": "/projetos/estacao-antartica/09",
+    "w": 1600,
+    "h": 207,
+    "legenda": "Diagrama Estrtural"
+   },
+   {
+    "src": "/projetos/estacao-antartica/10",
+    "w": 1600,
+    "h": 653,
+    "legenda": "Estudos de Vento"
+   },
+   {
+    "src": "/projetos/estacao-antartica/11",
+    "w": 1600,
+    "h": 529,
+    "legenda": "Detalhe Módulo"
+   },
+   {
+    "src": "/projetos/estacao-antartica/12",
+    "w": 1600,
+    "h": 787,
+    "legenda": "Perspectiva da Unidade Isolada"
+   },
+   {
+    "src": "/projetos/estacao-antartica/13",
+    "w": 1600,
+    "h": 480,
+    "legenda": "Detalhe da Unidade Isolada"
+   },
+   {
+    "src": "/projetos/estacao-antartica/14",
+    "w": 1600,
+    "h": 787,
+    "legenda": "Perspectiva da Unidade Isolada 02"
+   }
+  ]
+ },
+ {
+  "slug": "concept-offices",
+  "categoria": "incorporacao",
+  "titulo": "Concept Offices",
+  "ano": "2013",
+  "local": "Salvador, BA",
+  "area": "11.000 m²",
+  "status": "Projeto",
+  "programa": "Comercial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Yan Cunha, Luciano Goulart",
+  "fotografia": "",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Sobre"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O edifício Concept Offices (COO) desenvolvido pela Urban Recycle buscou compreender as questões locais da cidade de Salvador, implantando uma edificação de destaque e ao mesmo tempo de respeito à vizinhança pré-existente, a fim de propiciar harmonia ao bairro ao qual será inserido."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Projeto"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A edificação que conta com 26 pavimentos e um total de 11.000m² de área construída foi projetada e disposta no sítio de maneira eficiente do ponto de vista energético. Sua disposição permite o máximo de aproveitamento da ventilação natural e proteção contra o sol poente."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Grandes aberturas em toda a edificação possibilitam o aproveitamento da iluminação natural, resultando assim na redução dos custos energéticos e, portanto, nos custos de manutenção para o cliente final. Com fachadas moduladas e estruturas pré-fabricadas em concreto, a edificação foi projetada para a redução do custo na execução da obra e maior rapidez na entrega final. Cada pavimento tipo possui 412m² de área construída e conta com 5 salas individuais de aproximadamente 60m² cada. O Concept Offices (COO) conta com um sistema de piso elevado e instalações aparentes permitindo qualquer layout de escritório após a entrega da obra."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Construção"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto utilizará materiais leves e industrializados com técnicas simples e de rápida execução, com o objetivo de reduzir o custo de execução da obra. Dentre os diversos diferenciais do projeto, optou-se por colocar pequenas varandas pré-moldadas em aço de 5.00m², nas fachadas norte e sul. Estas varandas permitirão uma conexão visual com o bairro, que é predominantemente residencial, diminuindo o impacto visual de uma edificação de outro uso."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Além dos pavimentos tipo, optou-se também por incluir andares destinados para uso empresarial coletivo, com espaço para auditório, sala de reuniões e outros usos. A edificação também consta com espaços de uso aberto ao público externo como uma cafeteria, galeria de arte e restaurante no térreo e na cobertura."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/concept-offices/01",
+   "w": 1080,
+   "h": 1920,
+   "legenda": "Fachada Frontal"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/concept-offices/02",
+    "w": 600,
+    "h": 338,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/concept-offices/03",
+    "w": 768,
+    "h": 409
+   },
+   {
+    "src": "/projetos/concept-offices/04",
+    "w": 576,
+    "h": 900,
+    "legenda": "Vista do \"X\" da Entrada"
+   },
+   {
+    "src": "/projetos/concept-offices/05",
+    "w": 1068,
+    "h": 1899,
+    "legenda": "Perspectiva Fachada 01"
+   },
+   {
+    "src": "/projetos/concept-offices/06",
+    "w": 1600,
+    "h": 1098,
+    "legenda": "Pavimento Padrão"
+   },
+   {
+    "src": "/projetos/concept-offices/07",
+    "w": 1600,
+    "h": 2455,
+    "legenda": "Corte"
+   },
+   {
+    "src": "/projetos/concept-offices/08",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Perspectiva Interna"
+   },
+   {
+    "src": "/projetos/concept-offices/09",
+    "w": 1570,
+    "h": 837
+   }
+  ]
+ },
+ {
+  "slug": "campus-ufpr",
+  "categoria": "institucional",
+  "titulo": "Anexo de Campus da UFPR",
+  "ano": "2012",
+  "local": "Curitiba, PR",
+  "area": "11.000 m²",
+  "status": "Projeto",
+  "programa": "Comercial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Yan Cunha, Petra di Bert, Cati Bas Casp",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Verde como Intervenção"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Imaginar um Campus Universitário verde e de qualidade arquitetônica, conectado a uma cidade e a uma população como a de Curitiba foi o eixo principal para o desenvolvimento da proposta. Para Isso, optou-se, inicialmente, em entender as condicionantes do terreno junto ao programa arquitetônico solicitado distribuindo e ligando às necessidades de espaço de maneira sustentável, eficiente, inteligente e na escala humana."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Compatibilizar o grande programa arquitetônico para o projeto em uma área tão delicada e com grande quantidade de vegetação se mostrou uma árdua tarefa. Entretanto o respeito a este ponto tornou-se um direcionador do projeto modelando as edificações e o masterplan da área a partir deste princípio."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Novos Caminhos"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Foi proposto um fluxo dinâmico para o sítio, democratizando os acessos e concentrando-os em uma praça central que conta com um teatro aberto e um pequeno pavilhão de exposições de maneira que o espaço onde a intervenção foi proposta não exclua sua vizinhança, convidando os pedestres a entrarem no campus e participarem da rotina dos alunos dos cursos de artes, comunicação e design."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Em contra partida, no intuito de minimizar o impacto de veículos poluentes no sítio, foi proposta uma única via de acesso conectando a Rua do Bom Jesus ao estacionamento subterrâneo da UFPR, que já conta desde a primeira etapa com o número de vagas da futura ampliação, diminuindo os futuros custos com escavação e permitindo o desenvolvimento da vegetação preservada."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O número de vagas descobertas também foi reduzido, pois entendeu-se que não havia necessidade de ceder espaço para este tipo de transporte, priorizando os meios de transportes alternativos utilizados pelos jovens, como bicicleta, patins, skate etc."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Das edificações"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A solução arquitetônica adotada para as edificações propostas busca encontrar o equilíbrio do espaço construído com o lote e sua vizinhança."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Assim o programa solicitado foi distribuído em 3 edificações distintas, sendo uma principal dividida em dois volumes horizontais com 5 pavimentos cada, distantes por um grande átrio verde central e conexões via passarelas. Uma segunda edificação dividida em 4 volumes distintos e 2 pavimentos foi proposta para abrigar o programa da Reserva Técnica do MAE e a TV/Rádio Universitária da UFPR."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Além das novas edificações, foi proposta a requalificação do casarão existente com intuito de abrigar o auditório principal, os dois auditórios menores, o salão de exposição/Foyer e a coordenação geral dos cursos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Todas as edificações que foram propostas e modificadas contam com sanitários bem dimensionados e acessibilidade para PNE, democratizando seus usos."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Disposição dos Cursos e Ampliações"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Levando em consideração a melhor distribuição e comunicação dos cursos de Design, Artes e Comunicação foi proposto um sistema de “distribuição por torre”, locando assim em cada extremidade da edificação principal e centro de circulação vertical um curso diferente. Este modo de distribuição já prevê a inclusão de um novo curso objeto para a 2ª etapa a ser realizada posteriormente."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Optou-se em definir a ampliação da 2ª etapa possibilitando a inserção de mais um pavimento sobre o edifício principal, tornando mais fácil a construção e diminuindo os custos da ampliação, visto que as fundações já serão calculadas com a carga extra e a circulação vertical já estará pré-definida."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Estrutura e Materiais utilizados."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto buscou utilizar materiais e técnicas da região optando assim por um sistema estrutural misto de aço e concreto com lajes nervuradas de 40 cm de espessura. O uso desta tecnologia permitiu no projeto grandes vãos livres com altura de 5,50m para o térreo, primeiro e segundo pavimento e 3,90m para o terceiro e quarto pavimento."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Optou-se em utilizar como material de revestimento no pavimento térreo laminados de madeira reflorestada, amplamente produzida no estado do Paraná, representando a individualidade da edificação, promovendo conforto visual e a conexão da edificação com a vizinhança."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para os outros pavimentos optou-se em utilizar um sistema de fechamento vertical em blocos de cimento estrutural de fácil montagem e rápida execução. Para um melhor acabamento da edificação, foi projetado sobre os blocos de cimento uma massa única fina com textura sutil na cor branca."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para a pavimentação das edificações foi projetado um sistema misto de deck laminado de madeira reflorestada com rasgos para iluminação em LED, piso cimentício em dois tons de cinza e blocos de cimento intertravados com grama em seu interior."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Técnicas Sustentáveis"
+   },
+   {
+    "tipo": "texto",
+    "texto": "As edificações propostas buscam atender as novas certificações ambientais como o selo do Green Building e Acqua. Para isso a edificação conta com um misto de estratégias sustentáveis como: cobertura verde, captação de água pluvial, uso de materiais menos poluentes como a madeira reflorestada e o bloco de cimento com agregado reciclado, uso de marquises para proteção solar, aproveitamento da iluminação natural e uso de lâmpadas LED para o paisagismo, aproveitamento da ventilação cruzada, átrio central verde para redução da temperatura no verão e barreira acústica, brises em madeira laminada reflorestada para proteção solar no casarão reformado, Reserva técnica do MAE e Radio e TV da UFPR além do replantio de espécies vegetais próprias da região no entorno da edificação."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/campus-ufpr/01",
+   "w": 1600,
+   "h": 1073,
+   "legenda": "Perspectiva Geral"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/campus-ufpr/02",
+    "w": 600,
+    "h": 600,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/campus-ufpr/03",
+    "w": 600,
+    "h": 742,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/campus-ufpr/04",
+    "w": 1600,
+    "h": 1195,
+    "legenda": "Perspectiva Interna"
+   },
+   {
+    "src": "/projetos/campus-ufpr/05",
+    "w": 1500,
+    "h": 1059,
+    "legenda": "Planta Baixa Térreo Mezanino e Primeiro Pavimento"
+   },
+   {
+    "src": "/projetos/campus-ufpr/06",
+    "w": 1500,
+    "h": 1059,
+    "legenda": "Planta Baixa Segundo, Terceiro e Quarto Pavimento"
+   },
+   {
+    "src": "/projetos/campus-ufpr/07",
+    "w": 1500,
+    "h": 1059,
+    "legenda": "Garagem e Cobertura"
+   },
+   {
+    "src": "/projetos/campus-ufpr/08",
+    "w": 1400,
+    "h": 1045
+   },
+   {
+    "src": "/projetos/campus-ufpr/09",
+    "w": 1400,
+    "h": 1045
+   },
+   {
+    "src": "/projetos/campus-ufpr/10",
+    "w": 1600,
+    "h": 1195,
+    "legenda": "Perspectiva Salas de Pesquisa"
+   },
+   {
+    "src": "/projetos/campus-ufpr/11",
+    "w": 1600,
+    "h": 1195,
+    "legenda": "Perspectiva 02"
+   },
+   {
+    "src": "/projetos/campus-ufpr/12",
+    "w": 1600,
+    "h": 679,
+    "legenda": "Perspectiva Auditório"
+   }
+  ]
+ },
+ {
+  "slug": "pavilhao-gto",
+  "categoria": "residencial",
+  "titulo": "Pavilhão GTO",
+  "ano": "2012",
+  "local": "Camaçari, BA",
+  "area": "150 m²",
+  "status": "Em aprovação",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Yan Cunha",
+  "fotografia": "",
+  "nota": "",
+  "texto": [],
+  "capa": {
+   "src": "/projetos/pavilhao-gto/01",
+   "w": 1600,
+   "h": 836
+  },
+  "fotos": [
+   {
+    "src": "/projetos/pavilhao-gto/02",
+    "w": 1600,
+    "h": 752
+   },
+   {
+    "src": "/projetos/pavilhao-gto/03",
+    "w": 600,
+    "h": 380
+   },
+   {
+    "src": "/projetos/pavilhao-gto/04",
+    "w": 1600,
+    "h": 787
+   }
+  ]
+ },
+ {
+  "slug": "bromelia",
+  "categoria": "residencial",
+  "titulo": "Casa Bromélia",
+  "ano": "2010-2012",
+  "local": "Salvador, BA",
+  "area": "260 m²",
+  "status": "Construída",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira",
+  "fotografia": "Diego Viana e Marcio Correia Campos",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [
+   {
+    "tipo": "texto",
+    "texto": "A Casa Bromélia emerge como um manifesto da Urban Recycle no cenário da arquitetura residencial, uma experiência inaugural que transcende a mera edificação e se inscreve no tempo e no espaço como um organismo em potencial diálogo com seu entorno. Projetada e materializada entre janeiro de 2010 e dezembro de 2011, a residência se estrutura a partir de uma escuta atenta às demandas do habitante e das condições específicas do lugar, buscando uma simbiose entre objeto arquitetônico e ambiente natural."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto nasce do desafio de implantar uma residência em um espaço ainda não consolidado urbanisticamente, antecipando-se ao crescimento futuro e respondendo às transformações da paisagem construída. A configuração espacial se manifesta em dois pavimentos deslocados, conectados por uma escada em balanço, alojada dentro de um grande enquadramento translúcido de 4x4 metros. Esse elemento opera não apenas como uma transição vertical, mas como um dispositivo de iluminação e conexão entre interior e exterior."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A programação espacial articula os fluxos cotidianos sem hierarquizar usos de maneira estanque. No primeiro pavimento, a fluidez dos espaços se manifesta em uma sala ampla, uma cozinha americana, uma escada que assume protagonismo estrutural, um lavabo e uma área de serviço. No segundo pavimento, a intimidade se reconfigura em um conjunto que abarca uma suíte com closet integrado, dois quartos, um sanitário social, um hall e uma varanda que dissolve os limites entre abrigo e paisagem."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O processo construtivo se ancora na eficiência material e na inteligência tectônica. A escolha por materiais leves e industrializados responde à necessidade de rapidez executiva e redução de custos, sem comprometer a expressividade arquitetônica. Vidro, madeira laminada, concreto e pedriscos conformam uma gramática material que dialoga com as condições locais. Estruturalmente, a casa se articula em um sistema misto de concreto e aço, com destaque para a grande viga metálica de 12m x 0,80m, que viabiliza o vão livre sobre os quartos do pavimento superior, conferindo ao projeto uma leveza paradoxal, onde massa e gravidade se tensionam."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A Casa Bromélia se insere no contexto como um organismo regulador de seu próprio microclima. A orientação da edificação favorece a ventilação sudeste dominante, permitindo um fluxo contínuo de ar entre as aberturas opostas, em especial pela grande baywindow de 4x4m. A fachada poente, sujeita à maior incidência solar, recebe uma estratégia combinada: um revestimento em madeira laminada e um sistema de espaçamento de 20cm em relação à parede de alvenaria, criando um colchão de ar que atua como barreira térmica passiva. Pequenas aberturas e brises complementam esse dispositivo, mitigando a carga térmica sem comprometer a qualidade da luz e do ar internos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A escolha dos materiais se orienta por um compromisso com a redução do impacto ambiental. O telhado metálico substitui opções mais poluentes e introduz maior durabilidade ao sistema construtivo. De maneira prospectiva, a infraestrutura elétrica foi planejada para recepcionar tecnologias emergentes: pontos estratégicos foram instalados na garagem para futura adaptação a carregadores de veículos elétricos, reconhecendo a transição energética como um imperativo projetual."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A Casa Bromélia não se encerra em si mesma, mas se abre para o tempo e para a cidade, antecipando mudanças, adaptando-se ao imprevisto, sustentando a tensão entre permanência e transformação."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/bromelia/01",
+   "w": 1600,
+   "h": 1095
+  },
+  "fotos": [
+   {
+    "src": "/projetos/bromelia/02",
+    "w": 1600,
+    "h": 1108
+   },
+   {
+    "src": "/projetos/bromelia/03",
+    "w": 600,
+    "h": 318,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/bromelia/04",
+    "w": 1000,
+    "h": 550
+   },
+   {
+    "src": "/projetos/bromelia/05",
+    "w": 1282,
+    "h": 689
+   },
+   {
+    "src": "/projetos/bromelia/06",
+    "w": 1600,
+    "h": 898
+   },
+   {
+    "src": "/projetos/bromelia/07",
+    "w": 1600,
+    "h": 981
+   },
+   {
+    "src": "/projetos/bromelia/08",
+    "w": 1600,
+    "h": 1095
+   },
+   {
+    "src": "/projetos/bromelia/09",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "src": "/projetos/bromelia/10",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/bromelia/11",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/bromelia/12",
+    "w": 1600,
+    "h": 1195
+   },
+   {
+    "src": "/projetos/bromelia/13",
+    "w": 1600,
+    "h": 1195
+   },
+   {
+    "src": "/projetos/bromelia/14",
+    "w": 1600,
+    "h": 2037
+   },
+   {
+    "src": "/projetos/bromelia/15",
+    "w": 1600,
+    "h": 1195
+   },
+   {
+    "src": "/projetos/bromelia/16",
+    "w": 1600,
+    "h": 1195
+   },
+   {
+    "src": "/projetos/bromelia/17",
+    "w": 595,
+    "h": 794,
+    "legenda": "Perspectiva Lateral Oeste"
+   },
+   {
+    "src": "/projetos/bromelia/18",
+    "w": 1600,
+    "h": 1031,
+    "legenda": "Diagrama de Sustentabilidade"
+   },
+   {
+    "src": "/projetos/bromelia/19",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "src": "/projetos/bromelia/20",
+    "w": 1280,
+    "h": 830
+   },
+   {
+    "src": "/projetos/bromelia/21",
+    "w": 1280,
+    "h": 866
+   },
+   {
+    "src": "/projetos/bromelia/22",
+    "w": 595,
+    "h": 763
+   },
+   {
+    "src": "/projetos/bromelia/23",
+    "w": 595,
+    "h": 919
+   },
+   {
+    "src": "/projetos/bromelia/24",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "src": "/projetos/bromelia/25",
+    "w": 1600,
+    "h": 749
+   }
+  ]
+ },
+ {
+  "slug": "casa-gerbera",
+  "categoria": "residencial",
+  "titulo": "Casa Gerbera",
+  "ano": "2012",
+  "local": "Salvador, BA",
+  "area": "270 m²",
+  "status": "Construída",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Yan Cunha, Petra Di Bert",
+  "fotografia": "",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Sobre"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A Casa Gerbera foi projetada para responder às demandas do usuário respeitando o espaço de implantação e seu entorno."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A ideia do projeto foi implantar uma unidade residencial adaptada ao terreno em declive promovendo conforto visual e térmico/acústico ao morador, tirando o maior proveito das condicionantes climáticas da região. Para isso foi proposta uma edificação planejada em três volumes dispostos em dois pavimentos criando assim uma dinâmica no modo de circulação. Optou-se por criar no projeto um átrio central com replantio de espécies nativas da região de maneira a condicionar um microclima à edificação."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Programa"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O programa da casa que contempla uma área total de 260m² conta no primeiro pavimento com: sala de estar, escritório, cozinha, área de serviço, lavabo, escada e um átrio central. No segundo pavimento foi proposta a suíte do casal com closet integrado, dois quartos, sanitário social, hall, varanda e uma grande cobertura verde descoberta. O custo estimado do projeto será de R$1250,00/m², já incluído mão de obra."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Construção"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto utilizará materiais leves e industrializados com técnicas simples e de rápida execução de maneira a reduzir custo total da obra. Sendo assim, utilizou-se materiais facilmente encontrados na região como vidro, madeira laminado, concreto e pedriscos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para a estrutura da residência foi proposto o uso de concreto feito in loco com vigas invertidas e lajes aparentes, diminuindo os custos e expondo o material. Os fechamentos verticais contarão com vidro temperado sobre trilho protegidos por um brise de madeira."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Estratégias de Sustentabilidade"
+   },
+   {
+    "tipo": "texto",
+    "texto": "No que se refere às estratégias de sustentabilidade da residência, A Urban Recycle levou em consideração o montante que o cliente dispunha para a construção da casa."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Aproveitando as condicionantes climáticas específicas da região, a Casa Gerbera foi disposta para aproveitar o máximo da ventilação dominante e iluminação natural. A estratégia para utilização do brise de madeira em grande parte da fachada se dá principalmente para redução da carga térmica sobre a residência com um sistema de montagem e fixação especial com espaçamento de aproximadamente 10cm da parede de alvenaria criando um colchão de ar, tornando ainda mais efetivo a redução da carga térmica nas fachadas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A busca em usar materiais renováveis e menos poluentes foi chave para o projeto. Por exemplo, o uso na residência de telhado metálico no lugar de outra cobertura poluente. Também se levou em consideração a necessidade atual em diminuir o consumo de água e energia e para isso o escritório planejou um plano de sustentabilidade a médio prazo que incluirá o reaproveitamento total de água da residência para uso doméstico, uso da energia solar, planejamento das instalações elétricas para a possibilidade da utilização de carro elétrico no futuro e sistema de compostagem orgânica dos resíduos diários como adubo na horta da casa."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/casa-gerbera/01",
+   "w": 1600,
+   "h": 1195
+  },
+  "fotos": [
+   {
+    "src": "/projetos/casa-gerbera/02",
+    "w": 600,
+    "h": 299,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/casa-gerbera/03",
+    "w": 768,
+    "h": 299
+   },
+   {
+    "src": "/projetos/casa-gerbera/04",
+    "w": 1600,
+    "h": 1195
+   },
+   {
+    "src": "/projetos/casa-gerbera/05",
+    "w": 1600,
+    "h": 821,
+    "legenda": "Perspectiva Lateral Leste"
+   },
+   {
+    "src": "/projetos/casa-gerbera/06",
+    "w": 1536,
+    "h": 2752
+   },
+   {
+    "src": "/projetos/casa-gerbera/07",
+    "w": 1408,
+    "h": 792,
+    "legenda": "Perspectiva Fachada 02"
+   },
+   {
+    "src": "/projetos/casa-gerbera/08",
+    "w": 1600,
+    "h": 555,
+    "legenda": "Planta Baixa Pavimento Téreo"
+   },
+   {
+    "src": "/projetos/casa-gerbera/09",
+    "w": 1600,
+    "h": 555,
+    "legenda": "Planta Baixa Primeiro Pavimento"
+   },
+   {
+    "src": "/projetos/casa-gerbera/10",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Fachada Frontal"
+   },
+   {
+    "src": "/projetos/casa-gerbera/11",
+    "w": 1536,
+    "h": 2752
+   },
+   {
+    "src": "/projetos/casa-gerbera/12",
+    "w": 1408,
+    "h": 792,
+    "legenda": "Perspectiva Fachada 01"
+   },
+   {
+    "src": "/projetos/casa-gerbera/13",
+    "w": 1600,
+    "h": 1195
+   },
+   {
+    "src": "/projetos/casa-gerbera/14",
+    "w": 1600,
+    "h": 660,
+    "legenda": "Perspectiva Interna"
+   },
+   {
+    "src": "/projetos/casa-gerbera/15",
+    "w": 1380,
+    "h": 776,
+    "legenda": "Perspectiva Lateral Oeste"
+   },
+   {
+    "src": "/projetos/casa-gerbera/16",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/projetos/casa-gerbera/17",
+    "w": 1600,
+    "h": 765,
+    "legenda": "Diagrama de Sustentabilidade"
+   }
+  ]
+ },
+ {
+  "slug": "campus-unipampa",
+  "categoria": "institucional",
+  "titulo": "Campus Santana do Livramento, Unipampa",
+  "ano": "2011",
+  "local": "Santana do Livramento, RS",
+  "area": "5.000 m²",
+  "status": "Concurso Nacional",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Universidade como espaço de Transformação Social"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Estudar em uma universidade federal é quase sempre o maior sonho de muitos jovens e seus pais, em um país de grandes desafios e desigualdades como o Brasil. Compreender a universidade como instituição pluridisciplinar, espaço de transformação e debates de ideias fortalece e molda não só a nova força de trabalho, mas o quadro social do país."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Santana do Livramento a quase exatos \"meio caminho\" entre Porto Alegre e Montevidéu reflete uma realidade peculiar em um país tão extenso e com tantas fronteiras como o Brasil. Considerada como a fronteira da paz, sendo também em 2009, declarada oficialmente pelo governo brasileiro como a cidade símbolo da integração brasileira com os países membros do Mercosul, Livramento tem muito a que ensinar vizinhos na América do Sul e ao mundo quanto a respeito e convivência geográfica."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Embora o município seja referência quanto a sua integração regional, um dado curioso também se destaca quanto sua população divulgado no último censo realizado. Santana do Livramento apresentou um dos maiores índices de evasão populacional em todo o estado (-9,18%). Em números absolutos, se destaca na estimativa do IBGE, tendo perdido mais de 8 mil habitantes desde o Censo de 2000, caindo das 90.849 pessoas de dez anos atrás para 82.513 habitantes. Além disso, Livramento mesmo com o enorme potencial para pecuária, agricultura e atualmente para a vitivinicultura, conta altos índices de desemprego que de certa maneira são contraditórios à média nacional, nos levando à pergunta: “O que fazer para reverter este quadro”?"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Educação como investimento público"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Acredita-se que oferecer educação de qualidade é sem dúvida uma das principais respostas para o fortalecimento econômico do município, além de evitar uma maior evasão da população jovem que busca melhores oportunidades de estudo e trabalho em centros mais preparados para receber esta nova força. Embora seja necessário um planejamento político-social complexo e um longo caminho para reverter alguns índices, podemos dizer que o primeiro passo está sendo dado que é a expansão do campus da UNIPAMPA em Santana do Livramento, objeto deste trabalho."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Espaço dinâmico"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Seguindo o programa e as fases determinadas no edital para o desenvolvimento da edificação, foi disposto no terreno um bloco único de formato retangular com 36m x 36m, afastado 4,5m do ginásio “Maristão” existente. De sistema estrutural simples, misto de concreto e aço, o volume disposto no terreno foi adaptado segundo os fluxos de entrada para a nova edificação prezando a conexão do pátio existente, o ginásio e a nova edificação. Optou-se como início para o projeto dividir a edificação em 8 módulos padrões mais um pátio central possibilitando ao programa de necessidades melhor comunicação, eficiência e compatibilidade, minimizando custos com áreas possivelmente perdidas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A partir do design em módulos foi proposto uma edificação com 6 pavimentos e dois subsolos atendidos por um sistema eficiente de circulação vertical que conta com 2 elevadores, escada de emergência e sanitários masculino e feminino adaptados a portadores de necessidades especiais em todos os pavimentos. A edificação ocupa uma área de 36m x 36m apenas no térreo e primeiro pavimento formando um anel de comunicação. Para o restante dos pavimentos foi utilizado espaço referente de 4 módulos no formato “L” respondendo ao programa de necessidades de maneira eficiente e confortável. O projeto proposto atende a diversos pontos estabelecidos no edital como: Respeito a legislação municipal e ao programa solicitado; Possibilidade de ampliação; Eficiência energética; Inclusão de diversos parâmetros sustentáveis como: re-uso de água, uso de painéis fotovoltaicos; Implantação correta em lote; Exequibilidade; Harmonia e proporção do conjunto arquitetônico."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Compreender, pesquisar e inovar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Na busca do entendimento das características climáticas da região como o insolejamento e a ventilação predominante, optou-se por uma edificação modular com pátio central (térreo e 1° pavimento) e design direcionado a promover o cruzamento do vento sudeste. Considerando as diferenças de temperatura da região ao longo do ano foi disposto um sistema misto de vidro e brises móveis que podem ser adaptados segundo as necessidades de uso. A escolha destes materiais para fechamento é justificada também pelo maior controle e aproveitamento da iluminação natural, possibilitando assim uma melhor eficiência energética diminuindo custos a médio e longo prazo para a União. Embora a maior parte do programa esteja localizado na edificação de 8 módulos, optou-se por direcionar o programa referente à biblioteca em um espaço especial."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A biblioteca foi disposta sobre o primeiro pavimento da edificação antiga de maneira a valorizar o que consideramos de mais precioso para a sociedade atual, a cultura e memória."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O programa referente a biblioteca foi disposto em módulo único de 12 x 24m, acrescido de balanço no tamanho menor de 2 metros para a cidade, sendo um espaço de apreciação do aluno e para o visitante. A ideia principal em destacar a biblioteca é a compreensão da necessidade de valorização do estudo e da cultura. O módulo foi projetado segundo a mesma lógica estrutural e de fechamento da edificação maior, contando com misto de brise e vidro low-e."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Com pé direito de 6,20m o programa de necessidades pode ser disposto em dois pavimentos, sendo no térreo a área de estudo, administração, atendimento, lockers, sala de catalogação e espaços para leitura e no primeiro pavimento o programa do acervo da universidade."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Técnicas Construtivas / Materiais"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O sistema estrutural misto de fácil execução e baixa manutenção, possibilitou à edificação ao mesmo tempo ser leve e esteticamente agradável."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quanto ao uso de materiais para o fechamento externo, foi utilizado um sistema misto contanto com esquadrias, vidro low-e, grade metálica e painéis metálicos na cor laranja (veja detalhe) oferecendo segurança, ventilação e conforto térmico/acústico."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quanto aos materiais internos foi utilizadas divisões de espaços em paredes tipo dry-wall, bloco de cimento, forro e mobiliário em madeira industrializada OSB pintada na cor branca sobre piso elevado oferecem conforto visual e fácil manutenção técnica. A ideia do uso de paredes leves possibilita modificações no layout caso seja necessário no futuro. Para o interior também foi utilizado tons predominantemente pastéis diferentes da cor laranja, valorizando o espaço e trazendo conforto visual aos alunos e funcionários."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Eficiência energética e conforto ambiental"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A edificação projetada dispõe de diversos elementos e tecnologias sustentáveis para melhor eficiência energética e conforto térmico ambiental. Acreditamos que 4 pontos são necessários para se ter uma edificação de fato sustentável, sendo estes: Ecologicamente correto; Economicamente viável; Socialmente justo e Culturalmente diversos. Entendendo a importância destes pontos, foi aplicado na edificação elementos, materiais e técnicas mais verdes como: uso de água pluvial captada na cobertura e utilizada na limpeza de áreas comuns e jardinagem, uso de coletores solares para redução de custo energético, uso de cobertura vegetal para redução da temperatura do interior da edificação, grandes aberturas internas possibilitando cruzamento de ventilação natural e aproveitamento da iluminação natural, uso da marquise com brise para proteção de chuvas e redução da insolação direta, re-plantio de espécies vegetais do local no entorno da edificação auxiliando no microclima, vidros do tipo low-e e diminuição de materiais plásticos ou derivados de fontes de energia não renováveis."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Interatividade"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Além de diversos elementos para melhorar a socialização dos jovens da universidade como espaços cobertos e abertos para convivência, teatro externo, mesas de ping pong espalhadas pelo campus, área de projeção externa, optou-se por inserir aparelhos que propiciam pequenos Déjà vu aos alunos, como o balanço externo sobre o vão de entrada no térreo com intuito de promover uma sensação de uma memória de algo que aconteceu rapidamente em sua vida, que é a transformação da fase de jovem para adulto."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Laranja como escolha"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Laranja é uma cor alegre, segundo o significado das cores, laranja libera as emoções negativas, faz nos sentirmos menos inseguros, menos penosos e mais compreensivos com os defeitos dos outros. O laranja estimula a mente, renova a fé na vida e é antidepressivo, ideal para o espírito. A cor laranja também foi escolhida por ser muito visível, podendo ser associada a euforia, disposição enérgica e utilizada aqui para chamar a atenção que nesta edificação pode estar uma das respostas para o maior desenvolvimento do município de Santana do Livramento."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/campus-unipampa/01",
+   "w": 1600,
+   "h": 893,
+   "legenda": "Perspectiva Geral"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/campus-unipampa/02",
+    "w": 600,
+    "h": 309,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/campus-unipampa/03",
+    "w": 768,
+    "h": 513,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/campus-unipampa/04",
+    "w": 1126,
+    "h": 497,
+    "legenda": "Fachada Frontal"
+   },
+   {
+    "src": "/projetos/campus-unipampa/05",
+    "w": 1500,
+    "h": 702,
+    "legenda": "Planta Baixa Térreo e Primeiro Pavimento"
+   },
+   {
+    "src": "/projetos/campus-unipampa/06",
+    "w": 1500,
+    "h": 715,
+    "legenda": "Planta Baixa Segundo e Terceiro Pavimento"
+   },
+   {
+    "src": "/projetos/campus-unipampa/07",
+    "w": 1500,
+    "h": 708,
+    "legenda": "Planta Baixa Quanrto e Quinto Pavimento"
+   },
+   {
+    "src": "/projetos/campus-unipampa/08",
+    "w": 1600,
+    "h": 791,
+    "legenda": "Perspectiva da Biblioteca"
+   },
+   {
+    "src": "/projetos/campus-unipampa/09",
+    "w": 1600,
+    "h": 679,
+    "legenda": "Perspectiva do Pátio Interno"
+   },
+   {
+    "src": "/projetos/campus-unipampa/10",
+    "w": 1600,
+    "h": 1070,
+    "legenda": "Diagrama de Sustentabilidade"
+   },
+   {
+    "src": "/projetos/campus-unipampa/11",
+    "w": 600,
+    "h": 366,
+    "legenda": "Diagrama de Fases"
+   }
+  ]
+ },
+ {
+  "slug": "largos-do-pelourinho",
+  "categoria": "urbanismo",
+  "titulo": "Requalificação dos Largos do Pelourinho",
+  "ano": "2011",
+  "local": "Salvador, BA",
+  "area": "3.363 m²",
+  "status": "Concurso Nacional",
+  "programa": "Urbanismo",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Yan Cunha, Jacopo Spigaroli",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Cidade"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Com uma economia pulsante, resultante do aumento de investimentos públicos e privados em diversos setores, principalmente impulsionados pelo turismo, com os grandes eventos esportivos de 2014 e 2016 e o aumento de renda da população, a cidade de Salvador, tem tudo para se tornar uma boa e grande metrópole com destaque para o equilíbrio entre desenvolvimento econômico e desenvolvimento social, fórmula tão almejada por toda a sociedade brasileira e presente em todos os discursos políticos atuais."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Buscar aproveitar nas rápidas transformações as necessidades de implantação da infraestrutura necessária para os antigos e novos empreendimentos urbanos, resultado da grande fase de investimento na cidade. Esse aproveitamento pode de fato ser uma oportunidade histórica para implantação de espaços públicos e transporte de qualidade para a população de Salvador, resultando assim em um caminho de sucesso para todo o conjunto."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Entretanto acreditar somente no crescimento econômico de Salvador como parâmetro de bem estar social e qualidade de vida tem se tornado um erro constante que varia do discurso político ao bate papo informal nos fins de semana. Entender que o crescimento econômico sem o real aumento da qualidade de vida e infraestrutura é parcial, e que se estabelecidos irão gerar um ônus a ser dividido por toda a população."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "O Centro Histórico - Pelourinho"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Com sua rica história, o Pelourinho, localizado no CHS - Centro Histórico de Salvador, é sem dúvida o local mais visitado, fotografado e representativo do estado da Bahia. Suas pequenas ruas de paralelepípedo, sua rica arquitetura e o sorriso da população local envolvem o olhar de baianos e visitantes, que muitas vezes acabam não enxergando o drama urbano e os problemas sociais presentes na área."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Saindo do olhar do visitante, e se aprofundando e enxergando no espaço os seus problemas, encontramos no Pelourinho um tecido urbano frágil, desqualificado de infraestrutura, com excesso de áreas construídas e falta de espaços públicos de qualidade."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A proposta para requalificação dos Largos Tereza Baptista, Pedro Archanjo e Quincas Berro D`Água se torna de grande importância para o Pelourinho, de maneira que a boa requalificação dos largos poderá fortalecer o espaço urbano aumentando a qualidade de vida da população local e flutuante e valorizando ainda mais este patrimônio simbólico e cultural, chancelado pela UNESCO como Patrimônio Mundial."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "A Proposta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Compreendendo que o conjunto do Pelourinho será favorecido com a possibilidade de conexão dos largos, foi proposto para requalificação o conceito de continuidade dos mesmos através da pavimentação, paisagismo e elementos de mobiliário, promovendo uma continuidade no projeto e da vizinhança como todo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Optou-se como ponto de partida para proposta, definir um eixo principal que melhor conectasse os três largos auxiliando-se da pavimentação e do paisagismo proposto. Na busca do melhor cumprimento do edital, a proposta em continuidade se mostra muito positiva em diversos aspectos, inclusive quanto ao respeito no cumprimento do orçamento estipulado para reforma, pois ao se utilizar menos diversidade de materiais e técnicas construtivas será possível obter uma redução dos custos diretos e indiretos na obra, também promovendo um menor impacto visual em um espaço tão delicado e peculiar a se requalificar."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Principais problemas atuais nos Largos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Falta de acessibilidade para portadores de necessidades."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Inadequação dos materiais de revestimentos de piso."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Inadequação da cobertura da área do palco e plateia."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Inadequação da estrutura dos Quiosques."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Inexistência de áreas de apoio às produções."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Inexistência de saídas de emergência."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Número insuficiente e situação hidrossanitárias ruins."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Requalificação Geral"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto para requalificação dos Largos buscou ao mesmo tempo incluir na proposta a simplicidade, a efetividade, o respeito ao entorno e cumprimento orçamentário, sendo assim proposto um projeto baseado na relação análise e solução dos problemas divididas em dois momentos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Em um primeiro momento foi proposto a resolução dos problemas principais e imediatos dos largos requalificando assim o espaço com novos palcos e camarins, sanitários bem dimensionados, iluminação e pavimentação adequada, acessibilidade a cadeirantes e idosos com piso tátil e sanitários adaptados, ampliação do número de saídas de emergências além de novas coberturas para melhoria acústica, proteção da incidência solar e capacidade para captação de água da chuva."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para o segundo momento do projeto foi proposto entender e projetar as relações de diferenciais entre os largos oferecendo a ambiência necessária a cada espaço através do paisagismo incluindo estrutura de irrigação para facilitar sua manutenção, da iluminação cênica, novo desenho de mobiliário, sinalização e programação visual e do tratamento e pintura das fachadas dos imóveis que circundam o Largo quando necessário."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/largos-do-pelourinho/01",
+   "w": 1600,
+   "h": 787,
+   "legenda": "Perspectiva 01 Praça Quincas Berro D Água"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/largos-do-pelourinho/02",
+    "w": 1600,
+    "h": 811,
+    "legenda": "Perspectiva Bird Eye"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/03",
+    "w": 1600,
+    "h": 893,
+    "legenda": "Perspectiva 01 Praça Pedro Archanjo"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/04",
+    "w": 600,
+    "h": 337,
+    "legenda": "Evolução Praça 01: Pedro Archanjo"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/05",
+    "w": 1600,
+    "h": 1279,
+    "legenda": "Site Plan Pedro Archanjo"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/06",
+    "w": 1600,
+    "h": 790,
+    "legenda": "Perspectiva 02 Praça Pedro Archanjo"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/07",
+    "w": 1600,
+    "h": 787,
+    "legenda": "Perspectiva 03 Praça Pedro Archanjo"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/08",
+    "w": 600,
+    "h": 338,
+    "legenda": "Evolução: Praça Quincas Berro D Água"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/09",
+    "w": 1600,
+    "h": 1244,
+    "legenda": "Planta de Situação Praça Quincas Berro D Água"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/10",
+    "w": 1600,
+    "h": 787,
+    "legenda": "Perspectiva 02 Praça Quincas Berro D Água"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/11",
+    "w": 1600,
+    "h": 801,
+    "legenda": "Perspectiva 03 Praça Quincas Berro D Água"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/12",
+    "w": 600,
+    "h": 337,
+    "legenda": "Evolução: Praça Tereza Baptista"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/13",
+    "w": 1600,
+    "h": 1299,
+    "legenda": "Planta de Situação Praça Tereza Baptista"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/14",
+    "w": 1600,
+    "h": 878,
+    "legenda": "Perspectiva 01 Praça Tereza Baptista"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/15",
+    "w": 1600,
+    "h": 787,
+    "legenda": "Perspectiva 02 Praça Tereza Baptista"
+   },
+   {
+    "src": "/projetos/largos-do-pelourinho/16",
+    "w": 1600,
+    "h": 794,
+    "legenda": "Perspectiva 03 Praça Tereza Baptista"
+   }
+  ]
+ },
+ {
+  "slug": "urban-lofts",
+  "categoria": "incorporacao",
+  "titulo": "Urban Lofts",
+  "ano": "2011",
+  "local": "Salvador, BA",
+  "area": "4.645 m²",
+  "status": "Projeto",
+  "programa": "Residencial",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Sobre"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto residencial Urban Lofts busca modificar a maneira de ver arquitetura imobiliária na cidade de Salvador. Da escolha dos materiais da fachada, a planta que o cliente sempre sonhou, o projeto conceito buscou encontrar além de harmonia ao bairro ao qual a edificação será inserida, liberdade e qualidade de vida a seus moradores."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Programa"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto conta com múltiplas aberturas na fachada que permitem ao morador se comunicar com a cidade e ao bairro se integrando a paisagem de maneia harmônica. Seu sistema estrutural possibilita grandes espaços internos e o uso de piso elevado e de instalações aparentes permitem ao morador modificar o layout de seu apartamento da maneira que desejar possibilitando uma melhor interação e domínio do espaço interno."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Além dos pavimentos tipo, optou-se também por incluir na edificação espaços destinados para uso coletivo, como uma lavanderia, cafeteria e uma delicatesse buscando o maior conforto do morador e a redução de taxas do condomínio."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Uma das ideias mais importantes do Urban Lofts é que o morador receba para viver e diferente de pagar mensalmente taxas de condomínio a edificação se manterá sozinha gerando lucros para o morador. Essa ideia é possível apenas com a dosagem certa do numero de apartamentos e a relação do numero de espaços comuns."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Estratégias de sustentabilidade"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Levando a sério a ideia de sustentabilidade o edifício Urban Lofts, dispõem de diversos elementos, técnicas e materiais mais eficientes e menos poluentes. A edificação contará com tecnologias para captação de água pluvial no auxilio a jardinagem e limpeza de áreas comuns, sistemas geradores de energia alternativas como placas fotovoltaicas e turbinas eólicas de eixo horizontal na cobertura, materiais de revestimentos externos leves diminuindo o peso e o volume de concreto na estrutura, uso constante ventilação cruzada, grandes aberturas brisadas e um pátio interno com espécies da área."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/urban-lofts/01",
+   "w": 1600,
+   "h": 893,
+   "legenda": "Detalhe Fachada Principal"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/urban-lofts/02",
+    "w": 1600,
+    "h": 2263
+   },
+   {
+    "src": "/projetos/urban-lofts/03",
+    "w": 1600,
+    "h": 2263
+   },
+   {
+    "src": "/projetos/urban-lofts/04",
+    "w": 1600,
+    "h": 2263
+   },
+   {
+    "src": "/projetos/urban-lofts/05",
+    "w": 600,
+    "h": 338,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/urban-lofts/06",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/urban-lofts/07",
+    "w": 1536,
+    "h": 2752,
+    "legenda": "Perspectiva Fachada 01"
+   },
+   {
+    "src": "/projetos/urban-lofts/08",
+    "w": 1600,
+    "h": 679,
+    "legenda": "Perspectiva Interna 01"
+   },
+   {
+    "src": "/projetos/urban-lofts/09",
+    "w": 1600,
+    "h": 893,
+    "legenda": "Perspectiva Interna 02"
+   },
+   {
+    "src": "/projetos/urban-lofts/10",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Pavimento Padrão"
+   },
+   {
+    "src": "/projetos/urban-lofts/11",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Pavimento Padrão 02"
+   },
+   {
+    "src": "/projetos/urban-lofts/12",
+    "w": 1600,
+    "h": 900,
+    "legenda": "Pavimento Padrão 03"
+   },
+   {
+    "src": "/projetos/urban-lofts/13",
+    "w": 1600,
+    "h": 893,
+    "legenda": "Perspectiva Interna 03"
+   }
+  ]
+ },
+ {
+  "slug": "iab-tocantins",
+  "categoria": "institucional",
+  "titulo": "Instituto dos Arquitetos do Brasil, Tocantins",
+  "ano": "2011",
+  "local": "Palmas, TO",
+  "area": "8.000 m²",
+  "status": "Concurso Nacional",
+  "programa": "Uso misto",
+  "premio": "Menção Honrosa",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Susan C. George",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Cidade Planejada"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Capital e centro geográfico do Estado do Tocantins, Palmas, tem muito a ensinar ao Brasil. Conhecida nacionalmente por suas belezas naturais, planejamento urbano e potencial econômico, Palmas cresce em todos os sentidos em um ritmo elevado comparado a seus vizinhos. Suas grandes avenidas e paisagismo bem elaborados encantam turistas e viajantes que muitas vezes não conhecem este belo “pedaço” do Brasil. Sendo uma das capitais que mais crescem no Brasil de projetos modernos e arrojados, a cidade se tornou em 20 anos, uma das mais belas e bem equipadas do norte do país."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Projetada para “unir pessoas“, Palmas cresce segundo estimativas do Instituto Brasileiro de geografia e Estatística (IBGE), um crescimento populacional de mais de 110% em 2008 comparando com a população residente em 1996, saindo dos 86.116 habitantes para uma estimativa de 184.010 habitantes, além de um elevado crescimento econômico comparado a média brasileira."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Crescimento"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Crescimento a parte, os dados acima citados são apenas números quando não estão ligados ao desenvolvimento social. Como toda cidade em desenvolvimento, Palma também enfrenta seus problemas “domésticos”. Entretanto, ela tem se diferenciado de outras cidades do seu tamanho e até maiores através de uma arma infalível no combate de seus problemas: O Planejamento Estratégico."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Palmas é uma cidade que busca o planejamento, uma característica inteligente que só tem a acrescentar no desenvolvimento do município."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Do Projeto"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O planejamento estratégico da cidade de Palmas na busca de ampliação do espaço urbano, muitas vezes cria uma certa peculiaridade urbanística comparado a outras cidades brasileiras, como a localização do terreno disponível para elaboração do IAB -TO. Não é comum para arquitetos que atuam em metrópoles densamente construídas projetar em um ambiente “solto”, sem referências constituídas ou diretrizes estéticas pré estabelecidas. O terreno do projeto, em tese, representa tudo aquilo que arquitetos e construtores mais gostam, “o novo”."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Um espaço de 50 x 22m, coberto por uma vegetação de médio porte, em esquina, oferece ao arquiteto um espaço “estranho” mas com muito potencial. Para o desenvolvimento desta proposta, partiu-se inicialmente em observar o próprio espaço natural ao redor do terreno analisando sua relação com o ambiente, suas cores, texturas e claro, seu clima."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Seguindo o edital disponibilizado, foi proposto uma edificação com área total de 3.780m² a ser desenvolvida em etapas de construção distintas, todas de rápida execução, respeito ao programa requisitado, dentro das normas de acessibilidade, conforto ambiental e eco-eficiente. O foco do projeto buscou estabelecer uma relação entre o econômico e o funcional de maneira a possibilitar que a edificação seja ampliada em funcionamento seguindo o programa definido, sem prejuízo estético ou perda de eficiência."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Identificar e refletir"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A ideia de uma edificação que se valorize, reflita a natureza do estado do Tocantins e não “ofenda” sua vizinhança (mesmo que ainda não exista) esteve presente desde o início do processo de evolução formal da edificação. A escolha de uma “pele” brisada com placas em terracota de 0,90 x 3.5m sub divididas em 5 partes com aberturas prototipadas e design inteligente buscam o máximo de eficiência térmica e conforto visual."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Quanto à disposição de cores nos brises, optou-se por buscar no Jalapão, um dos símbolo naturais do estado do Tocantins a tonalidade e textura necessárias. Optando-se por um paleta de 5 cores: Laranja claro e laranja escuro representando a cor da terra viva; Verde representando a vegetação do Tocantins e dois tons de azul (claro e escuro ) representando o lindo céu do estado. Para disposição das placas coloridas ao longo da edificação uma imagem do Jalapão foi vetorizada e disposta na fachada servindo de molde para a organização das placas, harmonizando a vizinhança, enaltecendo a beleza estado do Tocantins e valorizando a arquitetura."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/iab-tocantins/01",
+   "w": 837,
+   "h": 826,
+   "legenda": "Perspectiva Fachada 01"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/iab-tocantins/02",
+    "w": 600,
+    "h": 302,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/iab-tocantins/03",
+    "w": 600,
+    "h": 312,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/iab-tocantins/04",
+    "w": 1600,
+    "h": 2145,
+    "legenda": "Fachada Frontal"
+   },
+   {
+    "src": "/projetos/iab-tocantins/05",
+    "w": 1500,
+    "h": 827,
+    "legenda": "Plantas Baixas"
+   },
+   {
+    "src": "/projetos/iab-tocantins/06",
+    "w": 1051,
+    "h": 576,
+    "legenda": "Perspectiva do Pátio Interno"
+   },
+   {
+    "src": "/projetos/iab-tocantins/07",
+    "w": 1600,
+    "h": 817,
+    "legenda": "Perspectiva da Área de Trabalho"
+   },
+   {
+    "src": "/projetos/iab-tocantins/08",
+    "w": 1276,
+    "h": 720,
+    "legenda": "Perspectiva do Auditório"
+   },
+   {
+    "src": "/projetos/iab-tocantins/09",
+    "w": 1368,
+    "h": 1263,
+    "legenda": "Diagrama de Sustentabilidade"
+   },
+   {
+    "src": "/projetos/iab-tocantins/10",
+    "w": 600,
+    "h": 335,
+    "legenda": "Detalhe Brises"
+   },
+   {
+    "src": "/projetos/iab-tocantins/11",
+    "w": 1600,
+    "h": 1067,
+    "legenda": "Maquete"
+   }
+  ]
+ },
+ {
+  "slug": "powder-housing",
+  "categoria": "incorporacao",
+  "titulo": "Powder Housing",
+  "ano": "2011",
+  "local": "Somerville, MA, EUA",
+  "area": "8.209 m²",
+  "status": "Concurso Internacional",
+  "programa": "Uso misto",
+  "premio": "Menção honrosa",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Do Projeto"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto para o concurso internacional, Powder Housing competition buscou entender as necessidades da prefeitura local, propondo uma edificação de uso misto com 27 lojas, 42 escritórios e 12 unidades residenciais em um espaço central da cidade de Somerville no estado americano de Massachusetts situado ao norte de Cambridge, no Condado de Middlesex."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Na busca da remodelação do espaço, antes utilizado por uma escola pública, foi proposto um edifício multi uso com três pavimentos e uma garagem subterrânea. Os espaços de lojas, escritórios e unidades residenciais foram conectados por um amplo pátio interno aberto com conexão para rua principal e para uma universidade ao fundo da edificação."
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto buscou criar diversos espaços e perspectivas com objetivo de atrair os moradores da região valorizando a edificação e o bairro de maneira organizada e saudável. Para isso buscou-se projetar além do programa obrigatório espaço abertos confortáveis e integrados. O projeto propõe a conexão dos usos, através de uma rampa central, localizada no pátio interior possibilitando a comunicação dos usuários e moradores. Uma ciclovia interna também foi proposta para atrair o público jovem, além de incentivar um transporte mais saudável e menos poluente."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Eficiência"
+   },
+   {
+    "tipo": "texto",
+    "texto": "No que se refere a eco eficiência, foi proposto para a edificação um sistema de captação de água pluvial para uso em jardinagem e limpeza das áreas comuns, uso de coletores solares para redução de custo energético, uso de cobertura vegetal para redução da temperatura da edificação no verão e grandes aberturas e janelas possibilitando aproveitamento da iluminação natural no inverno."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Por fim o projeto buscou responder às necessidades estabelecidas no edital incorporando sensibilidade na escala da edificação, realismo financeiro, qualidade de espaços e acessibilidade pública sem um maior impacto no sistema de circulação multimodal da região."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/powder-housing/01",
+   "w": 600,
+   "h": 357,
+   "legenda": "Perspectiva Fachada 03"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/powder-housing/02",
+    "w": 1332,
+    "h": 1006,
+    "legenda": "Vista"
+   },
+   {
+    "src": "/projetos/powder-housing/03",
+    "w": 1600,
+    "h": 849,
+    "legenda": "Perspectiva Fachada 02"
+   },
+   {
+    "src": "/projetos/powder-housing/04",
+    "w": 600,
+    "h": 318,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/powder-housing/05",
+    "w": 1600,
+    "h": 990,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/powder-housing/06",
+    "w": 1600,
+    "h": 846,
+    "legenda": "Perspectiva Fachada 01"
+   },
+   {
+    "src": "/projetos/powder-housing/07",
+    "w": 1600,
+    "h": 398,
+    "legenda": "Seção 01"
+   }
+  ]
+ },
+ {
+  "slug": "copa-arquitectura",
+  "categoria": "institucional",
+  "titulo": "Copa Arquitectura 2011",
+  "ano": "2011",
+  "local": "Moreno, Buenos Aires, Argentina",
+  "area": "7.445 m²",
+  "status": "Construído",
+  "programa": "Institucional",
+  "premio": "1º Lugar no Concurso Internacional Architecture for Humanity e 1º Lugar na 9ª Bienal Internacional de Arquitetura de São Paulo",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira",
+  "fotografia": "",
+  "nota": "Projeto desenvolvido na Urban Recycle Arch. Studio.",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Hoje"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Futebol é sempre uma oportunidade para unir pessoas, sendo elas jovens, idosos, peladeiros de fim de semana, profissionais, Argentinos, Brasileiros, Sul americanos ou não. Uma coisa é certa o futebol une."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Moreno à 36km de Buenos Aires resume a ineficiência do poder público para o auxilio de sua população, com 69,9% da sua população classificada como “pobre” a necessidade de revitalização não deve ser discutida apenas como sinônimo de melhorias na infra estrutura do local, mas sim numa grande revitalização urbana social com parceria entre o poder público e empresas privadas, possibilitando inclusão social e qualidade de vida de sua população."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Amanhã"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O amor dos argentinos pelo esporte, em especial ao futebol pode ser uma das ferramentas para essa mudança, o desenvolvimento do trabalho coletivo, da busca de superação e o respeito no jogo, são uma das lições aprendidas do campo para a vida. Aplicar estas lições a valores como: respeito a natureza, incentivo ao conhecimento, interação social e responsabilidades podem sem dúvida, transformar a vida destas pessoas."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "A Proposta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O foco principal do projeto foi estabelecer uma relação entre o social, o ecológico e o econômico, juntos em uma única edificação. Para que esta relação seja bem sucedida foi pensado uma edificação com múltiplas funções, de design retangular e sistema estrutural metálico de rápida construção e alta resistência."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Os espaços solicitados foram organizados em dois blocos horizontais, interrompidos por um caminho principal vazado verticalmente ligando a rua Del Carril ao campo de futebol."
+   },
+   {
+    "tipo": "texto",
+    "texto": "No pavimento térreo foram locados os espaços voltados ao uso comunitário e econômico, como a sala multifuncional, vestiários, lan house e espaço de comércio comunitário. O uso da cobertura possível através de uma escada lateral metálica, não ficou restrito apenas a cobertura verde, captação de águas pluviais e locação dos coletores solares, mas também evolve uma pequena horta, piscina comunitária, rede de descanso e visão privilegiada para o campo de futebol."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Fases de Construção"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto foi dividido em duas fases, a primeira para julho de 2011 situado no lado leste da edificação contando com os vestiários, sanitários, cozinha, espaço de comércio comunitário e lan house. Já na primeira fase também será disponibilizado o acesso a cobertura verde contando com a horta comunitária."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A segunda fase do projeto situada no lado oeste da edificação contará com a sala multiuso com acesso a internet, pequena oficina onde serão elaboradas atividades técnicas, espaço para leitura e descanso e uma piscina comunitária."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Eficiência energética"
+   },
+   {
+    "tipo": "texto",
+    "texto": "A edificação projetada dispõe de diversos elementos e tecnologias sustentáveis para melhor eficiência energética como: uso de água pluvial captada na cobertura e utilizada na irrigação da horta, uso de coletores solares para redução de custo energético, uso de cobertura vegetal para redução da temperatura do interior da edificação, grandes aberturas internas possibilitando cruzamento de ventilação natural e aproveitamento da iluminação natural, uso da marquise para proteção de chuva e redução da insolação direta, além do plantio de espécies vegetais do local no entorno da edificação ajudando no microclima."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Materiais"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto foi definido em dois blocos de construção similar, com sistema estrutural metálico de fácil execução e baixa manutenção."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Materiais Externos - Para o exterior da edificação foi utilizado um fechamento misto de vidro, bloco de cimento e grade metálica na cor laranja oferecendo segurança, ventilação e conforto visual."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Materiais Internos - As divisões interiores ficam por conta das parede de bloco de cimento, com forro em madeira industrializada OSB, diminuindo a temperatura e tornando o espaço mais acolhedor. O piso em cimento monolítico de fácil execução e baixo custo oferecem conforto visual e baixa manutenção. O mobiliário de madeira OSB, as luminárias de sobrepor de 150 x 15cm e os imagens dos jogadores argentinos valorizam o espaço e trazem confiança."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/copa-arquitectura/01",
+   "w": 1600,
+   "h": 720,
+   "legenda": "Perspectiva Fachada 02"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/copa-arquitectura/02",
+    "w": 600,
+    "h": 400,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/03",
+    "w": 600,
+    "h": 424,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/04",
+    "w": 1600,
+    "h": 703,
+    "legenda": "Perspectiva Geral 02"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/05",
+    "w": 1600,
+    "h": 727,
+    "legenda": "Perspectiva Fachada 01"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/06",
+    "w": 600,
+    "h": 400,
+    "legenda": "Diagrama Estrtural"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/07",
+    "w": 768,
+    "h": 355,
+    "legenda": "Diagrama de Fases"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/08",
+    "w": 819,
+    "h": 351,
+    "legenda": "Diagrama de Planejamento"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/09",
+    "w": 1440,
+    "h": 667,
+    "legenda": "Perspectiva Interna"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/10",
+    "w": 1600,
+    "h": 807,
+    "legenda": "Perspectiva Geral"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/11",
+    "w": 1600,
+    "h": 825,
+    "legenda": "Perspectiva Fachada 03"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/12",
+    "w": 600,
+    "h": 299,
+    "legenda": "Planta Baixa Pavimento Térreo"
+   },
+   {
+    "src": "/projetos/copa-arquitectura/13",
+    "w": 600,
+    "h": 425,
+    "legenda": "Cortes 01 e 02"
+   }
+  ]
+ },
+ {
+  "slug": "museu-do-meio-ambiente",
+  "categoria": "institucional",
+  "titulo": "Museu do Meio Ambiente",
+  "ano": "2010",
+  "local": "Salvador, BA",
+  "area": "11.000 m²",
+  "status": "Concurso Nacional",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira, Marcelo Caires",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Da Possibilidade de Intervenção"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Possibilitar qualidade de vida ao cidadão e respeito ao meio ambiente em uma grande metrópole urbana como a Cidade do Rio de Janeiro é uma tarefa difícil e exige a colaboração dos mais diversos setores. Promover a importância da conservação da biodiversidade e incluir na cultura social a necessidade da relação entre o ser humano e o meio ambiente, torna o projeto de expansão do Museu do Meio Ambiente de uma importância “impar” para garantia não só da qualidade de vida do carioca mas também do equilíbrio ambiental da Cidade do Rio de Janeiro."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Paisagem"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Optou-se como principio de projeto entender as características da paisagem, adaptando de maneira equilibrada as necessidades dos visitantes e o programa arquitetônico pré-estabelecido pelo termo de referência. Consideramos o conjunto do Jardim Botânico como o elemento “chave” do projeto e buscamos na própria natureza as soluções arquitetônicas, o partido adotado buscou referências na mistura da delicadeza da biodiversidade, na geografia física e no desejo de uma cidade melhor e mais saudável."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Do Projeto"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O projeto arquitetônico buscou solucionar os aspectos requeridos no concurso adequando os fluxos e separando os percursos de pedestres do percursos de carros, vans e serviços. A relação com seu entorno, passa a valer como elemento principal transformando não só a estética das edificação propostas mas também a solução paisagística."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Das Edificações."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A primeira edificação o “Edifício da Exposição de Longa Duração”, buscou continuar a ligação com o edifício histórico existente."
+   },
+   {
+    "tipo": "texto",
+    "texto": "No olhar do visitante a edificação proposta não se destaca a primeira vista, entretanto ao desenvolver o percurso proposto no projeto o visitante é induzido a observar as transformações estéticas das edificações (do antigo para contemporâneo), provocando no visitante uma sensação de liberdade em relação ao entorno."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/museu-do-meio-ambiente/01",
+   "w": 1571,
+   "h": 1098,
+   "legenda": "Perspectiva Geral"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/museu-do-meio-ambiente/02",
+    "w": 768,
+    "h": 508
+   },
+   {
+    "src": "/projetos/museu-do-meio-ambiente/03",
+    "w": 1572,
+    "h": 567,
+    "legenda": "Perspectiva Externa da Administração"
+   },
+   {
+    "src": "/projetos/museu-do-meio-ambiente/04",
+    "w": 600,
+    "h": 330,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/museu-do-meio-ambiente/05",
+    "w": 1572,
+    "h": 567,
+    "legenda": "Perspectiva Interna do Museu"
+   },
+   {
+    "src": "/projetos/museu-do-meio-ambiente/06",
+    "w": 768,
+    "h": 1098,
+    "legenda": "Diagramas"
+   },
+   {
+    "src": "/projetos/museu-do-meio-ambiente/07",
+    "w": 768,
+    "h": 567,
+    "legenda": "Perspectiva Auditório"
+   },
+   {
+    "src": "/projetos/museu-do-meio-ambiente/08",
+    "w": 1390,
+    "h": 708,
+    "legenda": "Perspectiva Interna 03"
+   }
+  ]
+ },
+ {
+  "slug": "praca-dos-tres-poderes",
+  "categoria": "urbanismo",
+  "titulo": "Praça dos Três Poderes de Florianópolis",
+  "ano": "2010",
+  "local": "Florianópolis, SC",
+  "area": "20.500 m²",
+  "status": "Concurso Nacional",
+  "programa": "Urbanismo",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Espaço"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Entender o espaço público como elemento físico de transformação urbano-social modifica a forma de encarar e intervir em metrópoles, utilizar o espaço público não apenas como “representação do poder” mas sim, com o verdadeiro sentido do uso público oferecendo a cidade possibilidades de uma melhor integração com sua população. Esta proposta para a nova “Praça dos Três Poderes” busca contemplar o sentido do uso funcional seguindo o critério “principal” estabelecido para este concurso que é a capacidade de locação rotativa de mais de 400 vagas para veículos, disponibilizando um sentido de fluxo de acesso sendo um desses acessos uma saída para Rua José da Costa Moellmann."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Acessos"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Além deste aceso, existem também no projeto dois pontos para o acesso de pedestres ao estacionamento, todos os acessos foram dimensionados com elevadores em locais de fácil acesso, ventilação e iluminação oferecendo rapidez e velocidade."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Na busca do respeito do orçamento, optou-se por dividir o projeto em três fases: A primeiro fase será o estacionamento, a segundo, uma praça cívica e a terceiro um eixo principal paisagístico. Existem diversos diferenciais no projeto, com destaque para: A forte circulação de ar no interior do estacionamento, a divisão por cores das vagas que oferecem ao usuário uma relação de fácil localização, e a possibilidade de múltiplos usos para a praça."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/praca-dos-tres-poderes/01",
+   "w": 1600,
+   "h": 913,
+   "legenda": "Perspectiva Geral 01"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/praca-dos-tres-poderes/02",
+    "w": 1468,
+    "h": 576,
+    "legenda": "Detalhes e Diagramas"
+   },
+   {
+    "src": "/projetos/praca-dos-tres-poderes/03",
+    "w": 1600,
+    "h": 1008,
+    "legenda": "Perspectiva Geral"
+   },
+   {
+    "src": "/projetos/praca-dos-tres-poderes/04",
+    "w": 1600,
+    "h": 928,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/praca-dos-tres-poderes/05",
+    "w": 1335,
+    "h": 729,
+    "legenda": "Diagramas"
+   },
+   {
+    "src": "/projetos/praca-dos-tres-poderes/06",
+    "w": 1572,
+    "h": 567,
+    "legenda": "Perspectiva Geral 02"
+   },
+   {
+    "src": "/projetos/praca-dos-tres-poderes/07",
+    "w": 1572,
+    "h": 567,
+    "legenda": "Perspectiva Geral 03"
+   }
+  ]
+ },
+ {
+  "slug": "confederacao-nacional-dos-municipios",
+  "categoria": "institucional",
+  "titulo": "Confederação Nacional dos Municípios",
+  "ano": "2010",
+  "local": "Brasília, DF",
+  "area": "5.118 m²",
+  "status": "Concurso Nacional",
+  "programa": "Institucional",
+  "premio": "",
+  "equipe": "Diego Viana Gomes, Juliana Meira Araujo Aguiar, Saul Kaminsky Bernfeld Oliveira",
+  "fotografia": "",
+  "nota": "",
+  "texto": [
+   {
+    "tipo": "titulo",
+    "texto": "Múltiplos"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Compreender a grande diversidade e multiplicidade das estruturas administrativas territoriais do nosso país, é o primeiro passo, para se chegar a um estado mais justo na produção e distribuição de suas riqueza."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Atualmente os mais de 5.000 municípios brasileiros representados pela CNM, não dispõem de uma estrutura adequada para a contínua luta de melhores políticas e de desenvolvimento municipal."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Único"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Formalizar toda a complexidade e diversidade que a CNM representa em uma única edificação, é uma tarefa complexa e difícil. Entretanto para este projeto buscou-se identificar não as diferenças, mas sim os pontos em comum que os municípios devem seguir a fim de nortear um bom desenvolvimento futuro. Na nossa concepção os pontos principais para este desenvolvimento sendo também os pontos utilizados para a conceituação deste projeto são: Transparência, Integração, Planejamento e Velocidade."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Da Forma"
+   },
+   {
+    "tipo": "texto",
+    "texto": "O processo de representação espacial da edificação partiu das especificidades de se construir em Brasília. Assim, foi proposto um grande átrio central de desenho tradicional, concebido com intuito de trazer umidade e consequentemente conforto térmico para a futura edificação, em seguida foi disposto as áreas de trabalho e as circulações vertical / horizontal em 3 pavimentos sobrepostos com formato de “U” e abertura para a rua principal."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Estruturas de Fechamento"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Optou-se para concepção estrutural da edificação, um sistema leve e de rápida execução em aço, possibilitando um grande vão aberto e permeável para dispor o programa arquitetônico necessário."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para a conexão das alas leste e oeste, foi proposto um sistema estrutural diferencial em treliça metálica, apoiado sobre pilares de maior diâmetro, oferecendo leveza a forma. Para o fechamento da edificações, foi proposto um sistema em três etapas, sendo a primeira um sistema de esquadria angular, tendo com fechamento em duas folhas de vidros fixa e duas móveis, um passadiço metálico para manutenção e circulação das correntes de ar e uma pele brisada metálica de alumínio micro perfurado para proteção da insolação e composição formal da edificação."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Paisagismo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para o paisagismo ,optou-se um desenho retilíneo inclinado, que complementa-se com o design da edificação. Um caminho principal também foi traçado, convidando o visitante ou andarilho que ali esteja passando, conhecer seu jardim interno, sentar em um dos muitos bancos de madeira, brincar no espelho"
+   },
+   {
+    "tipo": "texto",
+    "texto": "d´água ou apreciar algumas obras de artes como esculturas."
+   }
+  ],
+  "capa": {
+   "src": "/projetos/confederacao-nacional-dos-municipios/02",
+   "w": 1600,
+   "h": 893,
+   "legenda": "Perspectiva Geral"
+  },
+  "fotos": [
+   {
+    "src": "/projetos/confederacao-nacional-dos-municipios/01",
+    "w": 600,
+    "h": 338,
+    "legenda": "Evolução"
+   },
+   {
+    "src": "/projetos/confederacao-nacional-dos-municipios/03",
+    "w": 768,
+    "h": 567,
+    "legenda": "Planta de Situação"
+   },
+   {
+    "src": "/projetos/confederacao-nacional-dos-municipios/04",
+    "w": 1571,
+    "h": 1098,
+    "legenda": "Detalhe Estrutural"
+   },
+   {
+    "src": "/projetos/confederacao-nacional-dos-municipios/05",
+    "w": 768,
+    "h": 567,
+    "legenda": "Perspectiva da Área de Trabalho"
+   },
+   {
+    "src": "/projetos/confederacao-nacional-dos-municipios/06",
+    "w": 1600,
+    "h": 893,
+    "legenda": "Perspectiva do Pátio Interno"
+   },
+   {
+    "src": "/projetos/confederacao-nacional-dos-municipios/07",
+    "w": 768,
+    "h": 567,
+    "legenda": "Perspectiva Geral 01"
+   }
+  ]
+ }
+]
