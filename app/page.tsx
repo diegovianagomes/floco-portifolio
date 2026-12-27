@@ -1,47 +1,63 @@
-// page.tsx
-import Navigation from "@/components/navigation"
-import ImageGallery from "@/components/image-gallery"
-
-// Function to shuffle an array (Fisher-Yates algorithm)
-function shuffleArray<T>(array: T[]): T[] {
-  const newArray = [...array];
-  for (let i = newArray.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [newArray[i], newArray[j]] = [newArray[j], newArray[i]];
-  }
-  return newArray;
-}
-
-// Original image array
-const originalImages = [
-  "/colabore/07b4d092901061.5e570c745f3bc.jpg?height=800&width=1200",
-  "/jardim-botanico/06af0e19218987.5ff7248ac3ce5.jpg?height=800&width=1200",
-  "/alem-mar/alemmar002.jpg?height=800&width=1200",
-  "/ivan/ivan001.jpg?height=800&width=1200",
-  "/guyana/guyana002.JPG?height=800&width=1200",
-  "/lmd/lmd001.jpg?height=800&width=1200",
-  "/mimo/mimo001.JPG?height=800&width=1200",
-];
+import Link from "next/link"
+import Foto from "@/components/foto"
+import Grade from "@/components/grade"
+import { categorias, daCategoria, projetos, url } from "@/lib/projects"
 
 export default function Home() {
-  const galleryImages = shuffleArray(originalImages);
+  const abertura = projetos.find((p) => p.slug === "casa-alem-mar") ?? projetos[0]
 
   return (
-    <main className="flex min-h-screen flex-col md:flex-row bg-white">
-      {/* Navigation container - hidden on mobile, visible on desktop */}
-      <div className="hidden md:block md:w-[240px] md:p-8 md:fixed md:h-screen md:overflow-auto md:bg-white md:z-10">
-        <Navigation />
-      </div>
+    <>
+      <Link href={url(abertura)} className="block">
+        <Foto
+          foto={abertura.capa}
+          alt={abertura.titulo}
+          sizes="(min-width: 1024px) 85vw, 100vw"
+          prioridade
+          className="h-[58vh] w-full object-cover lg:h-[70vh]"
+        />
+      </Link>
 
-      {/* Mobile navigation - only visible on mobile */}
-      <div className="block md:hidden fixed z-50 w-full">
-        <Navigation />
-      </div>
+      <section className="secao par pt-6 lg:pt-8">
+        <h1 className="titulo">Floc.o Arquitetura</h1>
+        <p className="max-w-[62ch] leading-relaxed">
+          Somos um estúdio que transcende a mera execução de projetos, onde a arquitetura e o design de interiores se
+          convergem em uma prática que questiona, desconstrói e reconfigura as noções de espaço, função e
+          sustentabilidade.
+        </p>
+      </section>
 
-      {/* Gallery - full screen on mobile */}
-      <div className="flex-1 md:ml-[240px] bg-white h-screen w-full absolute inset-0 md:relative">
-        <ImageGallery images={galleryImages} interval={5000} fadeTime={2000} />
-      </div>
-    </main>
+      <section className="secao mt-16 lg:mt-24">
+        <div className="par border-t border-fio pt-6">
+          <h2 className="text-xl font-medium">Projetos</h2>
+          <ul className="text-xl font-medium lg:text-2xl">
+            {categorias.map((c) => (
+              <li key={c.slug}>
+                <a href={`#${c.slug}`} className="block py-1 hover:text-azul">
+                  {c.nome} <span className="font-normal text-cinza">{daCategoria(c.slug).length}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {categorias.map((c) => {
+        const lista = daCategoria(c.slug)
+        return (
+          <section key={c.slug} id={c.slug} className="secao mt-20 scroll-mt-20 lg:mt-28 lg:scroll-mt-0">
+            <div className="flex flex-wrap items-baseline justify-between gap-4 border-t border-fio pb-8 pt-6">
+              <h2 className="titulo">{c.nome}</h2>
+              {lista.length > 4 && (
+                <Link href={`/${c.slug}`} className="font-medium text-azul hover:underline">
+                  Ver os {lista.length} projetos
+                </Link>
+              )}
+            </div>
+            <Grade projetos={lista.slice(0, 4)} />
+          </section>
+        )
+      })}
+    </>
   )
 }

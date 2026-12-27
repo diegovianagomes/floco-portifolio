@@ -10,6 +10,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        tinta: "#16181d",
+        cinza: "#5b6070",
+        azul: "#4a63b5",
+        fio: "#e3e8f2",
+        nevoa: "#eef2fa",
         teal: "rgb(var(--teal) / <alpha-value>)",
         coral: "rgb(var(--coral) / <alpha-value>)",
         mint: "rgb(var(--mint) / <alpha-value>)",

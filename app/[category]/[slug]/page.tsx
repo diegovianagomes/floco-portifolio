@@ -1,126 +1,110 @@
-import Image from "next/image"
+import type { Metadata } from "next"
+import Link from "next/link"
 import { notFound } from "next/navigation"
-import PageLayout from "@/components/page-layout"
-import FloorPlansCarousel from "@/components/FloorPlansCarousel"
-import projectData, { ProjectItem, ProjectCategory, ProjectData } from "@/data/projectData"
+import Foto from "@/components/foto"
+import { daCategoria, projetos, url } from "@/lib/projects"
 
-interface PageProps {
-  params: {
-    category: string
-    slug: string
+type Props = { params: Promise<{ category: string; slug: string }> }
+
+export const dynamicParams = false
+export const generateStaticParams = () => projetos.map((p) => ({ category: p.categoria, slug: p.slug }))
+
+const buscar = async (params: Props["params"]) => {
+  const { category, slug } = await params
+  return projetos.find((p) => p.categoria === category && p.slug === slug)
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const p = await buscar(params)
+  if (!p) return {}
+  const texto = p.texto.find((b) => b.tipo === "texto")?.texto
+  const resumo = texto
+    ? texto.length > 155 ? `${texto.slice(0, 152).replace(/\s+\S*$/, "")}...` : texto
+    : [p.titulo, p.programa, p.local, p.ano].filter(Boolean).join(", ")
+  return {
+    title: p.titulo,
+    description: resumo,
+    openGraph: { title: p.titulo, description: resumo, images: [`${p.capa.src}-1600.webp`] },
   }
 }
 
-export default async function ProjectPage({ params }: PageProps) {
-  const { category, slug } = await Promise.resolve(params)
+export default async function PaginaProjeto({ params }: Props) {
+  const p = await buscar(params)
+  if (!p) notFound()
 
-  // Check if the category and slug exist in our data
-  if (!projectData[category] || !projectData[category][slug]) {
-    notFound()
-  }
-
-  const project = projectData[category][slug]
-
-  // Check if floor plans exist and are valid
-  const hasValidFloorPlans = project.floorPlans &&
-                          project.floorPlans.length > 0 &&
-                          project.floorPlans[0] !== ""
+  const irmaos = daCategoria(p.categoria)
+  const proximo = irmaos[(irmaos.indexOf(p) + 1) % irmaos.length]
+  const ficha = [
+    ["Local", p.local],
+    ["Ano", p.ano],
+    ["Área", p.area],
+    ["Programa", p.programa],
+    ["Status", p.status],
+    ["Premiações", p.premio],
+    ["Equipe", p.equipe],
+    ["Fotografia e imagens", p.fotografia],
+  ].filter(([, valor]) => valor)
 
   return (
-    <PageLayout>
-      <div className="px-8 mt-8">
-        <div className="flex w-full justify-between mt-4 border-b-4 border-[#B7CCE9] ">
-          <h1 className="mb-4  font-bold text-xl text-[#B7CCE9] font-sans antialiased">{project.title}</h1>
-        </div>
-      </div>
+    <article>
+      <Foto
+        foto={p.capa}
+        alt={p.titulo}
+        sizes="(min-width: 1024px) 85vw, 100vw"
+        prioridade
+        className="h-[52vh] w-full object-cover lg:h-[70vh]"
+      />
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full mb-8 p-8">
-        <div className="w-full hidden md:block ">
-        </div>
-        <div className="w-full pr-8">
-          {project.description.split('\n').map((paragraph, index) => (
-            <p key={index} className="text-[#91A8E0] mb-4">
-              {paragraph}
-            </p>
-          ))}
-        </div>
-      </div>
-
-      <div className="grid grid-cols-1 gap-4">
-          {project.images.map((image: string, index: number) => (
-            <div key={index} className="w-full bg-white pl-8 pr-8 pt-4 pb-4">
-              <Image
-                src={image || "/placeholder.svg"}
-                alt={`${project.title} - Imagem ${index + 1}`}
-                width={800}
-                height={600}
-                className="w-full h-auto"
-              />
+      <div className="secao par pt-6 lg:pt-8">
+        <h1 className="titulo">{p.titulo}</h1>
+        <div>
+          <dl className="text-[15px]">
+            {ficha.map(([nome, valor]) => (
+              <div key={nome} className="grid grid-cols-[7.5rem_1fr] gap-4 border-b border-fio py-2.5 first:pt-0">
+                <dt className="text-cinza">{nome}</dt>
+                <dd className="whitespace-pre-line">{valor}</dd>
+              </div>
+            ))}
+          </dl>
+          {p.nota && <p className="pt-3 text-sm text-cinza">{p.nota}</p>}
+          {p.texto.length > 0 && (
+            <div className="max-w-[62ch] space-y-4 pt-10 leading-relaxed">
+              {p.texto.map((b) =>
+                b.tipo === "titulo" ? (
+                  <h2 key={b.texto} className="pt-4 text-lg font-medium">{b.texto}</h2>
+                ) : (
+                  <p key={b.texto}>{b.texto}</p>
+                ),
+              )}
             </div>
-          ))}
+          )}
+        </div>
       </div>
 
-      {/* Floor plans carousel component */}
-      {hasValidFloorPlans && (
-        <FloorPlansCarousel
-          floorPlans={project.floorPlans!}
-          projectTitle={project.title}
-        />
+      {p.fotos.length > 0 && (
+        <div className="secao mt-16 gap-6 sm:columns-2 lg:mt-24">
+          {p.fotos.map((f, i) => (
+            <figure key={f.src} className="mb-6 break-inside-avoid">
+              <Foto
+                foto={f}
+                alt={f.legenda || `${p.titulo}, imagem ${i + 2}`}
+                sizes="(min-width: 1024px) 40vw, (min-width: 640px) 50vw, 100vw"
+                className="h-auto w-full bg-nevoa"
+              />
+              {f.legenda && <figcaption className="pt-2 text-sm text-cinza">{f.legenda}</figcaption>}
+            </figure>
+          ))}
+        </div>
       )}
 
-      <div className="flex w-full justify-between mt-4 border-b-4 border-[#B7CCE9] "></div>
-
-      <div className="grid grid-cols-2 gap-8 w-full mb-8 mt-8 pl-8 delay-1000">
-        <div className="w-full border-d-2">
-          <p className="font-normal text-sm font-sans antialiased">Equipe: </p>
-          <div className="font-light text-sm font-sans antialiased">
-            {project.equipe.split('\n').map((member, index) => (
-              <div key={index} className="mb-1">{member}</div>
-            ))}
-          </div>
-          <div className="font-normal text-xs text-gray-500 font-sans antialiased pb-2">{project.isUrban}</div>
-          {project.fotografia && (
-            <>
-              <p className="font-normal text-sm font-sans antialiased">Fotografia: </p>
-              <p className="font-light text-sm font-sans antialiased pb-2">{project.fotografia}</p>
-            </>
-          )}
-          {project.video && (
-            <>
-              <p className="font-normal text-sm font-sans antialiased">Video: </p>
-              <p className="font-light text-sm font-sans antialiased ">{project.video}</p>
-            </>
-          )}
+      {proximo !== p && (
+        <div className="secao mt-16 lg:mt-24">
+          <Link href={url(proximo)} className="group block border-t border-fio pt-6">
+            <span className="text-cinza">Próximo projeto</span>
+            <span className="titulo mt-1 block group-hover:text-azul">{proximo.titulo}</span>
+          </Link>
         </div>
-
-        <div className="w-full">
-          <p className="font-normals text-sm font-sans antialiased">Status: </p>
-          <p className="font-light text-sm font-sans antialiased pb-2">{project.status}</p>
-          <p className="font-normal text-sm font-sans antialiased">Localização: </p>
-          <p className="font-light text-sm font-sans antialiased pb-2">{project.localizacao}</p>
-          <p className="font-normal text-sm font-sans antialiased">Área: </p>
-          <p className="font-light text-sm font-sans antialiased pb-2">{project.area}</p>
-          {project.premio && (
-            <>
-              <p className="font-normal text-sm font-sans antialiased">Premiações: </p>
-              <p className="font-light text-sm font-sans antialiased ">{project.premio}</p>
-            </>
-          )}
-        </div>
-      </div>
-    </PageLayout>
+      )}
+    </article>
   )
-}
-
-// Generate static paths for all projects
-export function generateStaticParams() {
-  const paths: { category: string; slug: string }[] = []
-
-  Object.entries(projectData).forEach(([category, projects]) => {
-    Object.keys(projects).forEach((slug) => {
-      paths.push({ category, slug })
-    })
-  })
-
-  return paths
 }
